@@ -1,0 +1,48 @@
+server:
+  port: 18080
+  # 只监听本机回环地址：配置面板只给本机浏览器用，不需要对外开端口，
+  # 同时避免首次启动时 Windows 防火墙弹「允许访问网络」。
+  address: 127.0.0.1
+  tomcat:
+    # 固定 Tomcat 工作目录，不写就每次启动在 java.io.tmpdir 下新建一个
+    # tomcat.<port>.<随机数>。那个目录靠 File.deleteOnExit() 清理，而
+    # deleteOnExit 删不掉非空目录（里面有 work\Tomcat\...），于是每启动
+    # 一次就永久多一个空目录 —— 开发期一天十几次，几个月就是几千个。
+    # 相对路径按进程工作目录解析，即 exe 旁的 runtime\tomcat
+    # （也是 WuwaRotationHelperApplication 里重定向的 java.io.tmpdir 所在目录）。
+    basedir: runtime/tomcat
+
+spring:
+  main:
+    headless: false    # 关闭 headless 模式（Swing 悬浮窗需要 AWT 窗口）
+  mvc:
+    pathmatch:
+      matching-strategy: ant_path_matcher   # Springfox 兼容 Spring Boot 2.6.x
+
+# wuwa.vision.* 默认值不再写在这里，默认值单一来源 = WuwaVisionProperties Java 字段初始值；
+# 用户配置走 config/overlay-settings.json 和 config/match-settings.json
+#
+# 例外说明：引擎节拍（默认 80ms，见 WuwaVisionProperties.EngineConfig）没有对应的 JSON 配置文件，
+# 需要覆盖时取消下面几行注释即可（也可用命令行 --wuwa.vision.engine.tick-interval-ms=100）。
+# 注意 fixedDelay 语义：实际周期 = 本值 + 单拍耗时（截屏 + 模板匹配），低端机上周期会明显大于本值。
+# GONE 消抖：默认连续 2 拍、间隔 ≥100ms 才认定「图标已消失」；设为 1 可退回单帧判定。
+# GONE 观察期：默认就绪后 500ms 内不判消失（图标出现有约 425ms 的光效渲染过程）；设 0 关闭。
+# wuwa:
+#   vision:
+#     engine:
+#       tick-interval-ms: 80
+#       gone-confirm-samples: 2
+#       gone-confirm-gap-ms: 100
+#       gone-guard-ms: 500
+
+logging:
+  level:
+    com.wuwa.vision: DEBUG
+    org.bytedeco: WARN
+
+# ==================== Knife4j / Swagger ====================
+knife4j:
+  enable: true                    # 启用 Knife4j 增强
+  setting:
+    enable-swagger-models: true   # 显示 Swagger Models
+    enable-footer: false          # 不显示 footer

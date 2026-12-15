@@ -1,0 +1,62 @@
+HELP.md
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+/debug-output/
+/logs/
+/rotations/
+# 本地维护的识别素材与轴，打包时从 templates/ 组装进发布包
+/src/main/resources/templates/
+/src/main/resources/rotations/
+
+### 运行期生成的外部覆盖配置（设置 API 落盘，机器本地） ###
+/config/
+
+### 前端（Vue SPA） ###
+/web/node_modules/
+/web/node/
+# 构建产物：mvn package 时由 frontend-maven-plugin 自动生成
+/src/main/resources/static/
+# history插件生成的历史文件
+/web/.history/
+
+### 运行期 / 工具产生的本机文件（不进仓库） ###
+/runtime/
+/.m2/
+/.dsh-acl-report/
+/.dsh-tmp/
+/.claude/
+/.numba_cache/
+/shots/
+hs_err_pid*.log
+/debug.log
+*.log

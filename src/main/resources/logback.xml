@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <!-- 控制台输出 -->
+    <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder>
+            <pattern>%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 文件输出（滚动日志） -->
+    <appender name="FILE" class="ch.qos.logback.core.rolling.RollingFileAppender">
+        <file>logs/wuwa-rotation-helper.log</file>
+        <rollingPolicy class="ch.qos.logback.core.rolling.SizeAndTimeBasedRollingPolicy">
+            <fileNamePattern>logs/wuwa-rotation-helper.%d{yyyy-MM-dd}.%i.log</fileNamePattern>
+            <maxFileSize>10MB</maxFileSize>
+            <maxHistory>7</maxHistory>
+        </rollingPolicy>
+        <encoder>
+            <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n</pattern>
+        </encoder>
+    </appender>
+
+    <!-- 本次启动的内存日志（Web 日志页查询用）。外面套 AsyncAppender：
+         业务线程只入队，不在这里做格式化/加锁；队列满时宁可丢 UI 日志也不阻塞业务。 -->
+    <appender name="MEMORY" class="com.wuwa.vision.logging.MemoryLogAppender" />
+    <appender name="MEMORY_ASYNC" class="ch.qos.logback.classic.AsyncAppender">
+        <queueSize>4096</queueSize>
+        <discardingThreshold>0</discardingThreshold>
+        <neverBlock>true</neverBlock>
+        <includeCallerData>false</includeCallerData>
+        <appender-ref ref="MEMORY" />
+    </appender>
+
+    <!-- 应用日志级别 -->
+    <logger name="com.wuwa.vision" level="DEBUG" />
+
+    <!-- JavaCV / OpenCV 原生库日志（libpng / iCCP 等警告静默） -->
+    <logger name="org.bytedeco" level="ERROR" />
+    <logger name="org.bytedeco.javacpp" level="ERROR" />
+    <logger name="org.bytedeco.opencv" level="ERROR" />
+
+    <root level="INFO">
+        <appender-ref ref="CONSOLE" />
+        <appender-ref ref="FILE" />
+        <appender-ref ref="MEMORY_ASYNC" />
+    </root>
+</configuration>

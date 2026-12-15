@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-parent</artifactId>
+        <version>2.6.13</version>
+        <relativePath/>
+    </parent>
+
+    <groupId>com.wuwa</groupId>
+    <artifactId>wuwa-rotation-helper</artifactId>
+    <version>0.1.0-SNAPSHOT</version>
+    <packaging>jar</packaging>
+
+    <name>Wuwa Rotation Helper</name>
+    <description>鸣潮视觉辅助 — 本地识图 + 悬浮窗 + Web 配置面板</description>
+
+    <licenses>
+        <license>
+            <name>GNU Affero General Public License v3.0</name>
+            <url>https://www.gnu.org/licenses/agpl-3.0.html</url>
+            <distribution>repo</distribution>
+        </license>
+    </licenses>
+
+    <properties>
+        <java.version>1.8</java.version>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <javacv.version>1.5.9</javacv.version>
+        <jna.version>5.13.0</jna.version>
+        <!-- 跳过前端构建：mvn package -Dfrontend.skip=true（static/ 里需已有产物） -->
+        <frontend.skip>false</frontend.skip>
+        <!-- 产物基名（不含扩展名）：发布包的 jar 用这个文件名，
+             打包脚本 build-dist.ps1 也按它定位产物 -->
+        <app.binary>WuwaRotationHelper</app.binary>
+    </properties>
+
+    <!-- Maven Central 直连（aliyun 镜像缺少部分 classifier 依赖） -->
+    <repositories>
+        <repository>
+            <id>repo1-maven</id>
+            <url>https://repo1.maven.org/maven2</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>false</enabled></snapshots>
+        </repository>
+    </repositories>
+    <!-- 插件同样直连（aliyun 镜像缺少部分插件） -->
+    <pluginRepositories>
+        <pluginRepository>
+            <id>repo1-maven-plugin</id>
+            <url>https://repo1.maven.org/maven2</url>
+            <releases><enabled>true</enabled></releases>
+            <snapshots><enabled>false</enabled></snapshots>
+        </pluginRepository>
+    </pluginRepositories>
+
+    <dependencies>
+        <!-- ==================== Lombok ==================== -->
+        <dependency>
+            <groupId>org.projectlombok</groupId>
+            <artifactId>lombok</artifactId>
+            <optional>true</optional>
+        </dependency>
+
+        <!-- ==================== Spring Boot ==================== -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-web</artifactId>
+        </dependency>
+
+        <!-- ==================== JavaCV / OpenCV ==================== -->
+        <!-- JavaCV API（javacpp/opencv/openblas 的 Java 绑定按需传递进来） -->
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>javacv</artifactId>
+            <version>${javacv.version}</version>
+        </dependency>
+        <!-- 原生库只打 Windows x64 一个平台（发布目标：Windows 桌面端）；
+             版本号为与 javacv 1.5.9 配套的 preset 版本，升级 javacv 时需同步 -->
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>javacpp</artifactId>
+            <version>${javacv.version}</version>
+            <classifier>windows-x86_64</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>openblas</artifactId>
+            <version>0.3.23-${javacv.version}</version>
+            <classifier>windows-x86_64</classifier>
+        </dependency>
+        <dependency>
+            <groupId>org.bytedeco</groupId>
+            <artifactId>opencv</artifactId>
+            <version>4.7.0-${javacv.version}</version>
+            <classifier>windows-x86_64</classifier>
+        </dependency>
+
+        <!-- ==================== Knife4j / Swagger ==================== -->
+        <dependency>
+            <groupId>com.github.xiaoymin</groupId>
+            <artifactId>knife4j-spring-boot-starter</artifactId>
+            <version>3.0.3</version>
+        </dependency>
+
+        <!-- ==================== JNA：高效截屏 ==================== -->
+        <dependency>
+            <groupId>net.java.dev.jna</groupId>
+            <artifactId>jna</artifactId>
+            <version>${jna.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>net.java.dev.jna</groupId>
+            <artifactId>jna-platform</artifactId>
+            <version>${jna.version}</version>
+        </dependency>
+
+        <!-- ==================== 测试 ==================== -->
+        <dependency>
+            <groupId>org.springframework.boot</groupId>
+            <artifactId>spring-boot-starter-test</artifactId>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <build>
+        <!-- 产物名固定为 WuwaRotationHelper，也用作用户看到的文件名 ——
+             小写连字符的 wuwa-rotation-helper.jar 太像半成品 -->
+        <finalName>${app.binary}</finalName>
+        <plugins>
+            <plugin>
+                <groupId>org.springframework.boot</groupId>
+                <artifactId>spring-boot-maven-plugin</artifactId>
+                <configuration>
+                    <mainClass>com.wuwa.vision.WuwaRotationHelperApplication</mainClass>
+                </configuration>
+            </plugin>
+            <!-- 不再用 Launch4j 生成 exe：发布包由 build-dist.ps1 里的「启动.bat」
+                 直接调用包内 jre\bin\javaw.exe -jar 启动；mvn package 只产出 jar。 -->
+            <!-- ==================== 前端构建（Vue SPA → static/） ====================
+                 mvn package 时自动：安装 Node → npm ci → vite build。
+                 产物输出到 src/main/resources/static/（gitignore，不提交）。
+                 开发期改前端用 npm run dev 热更新，不走此插件。 -->
+            <plugin>
+                <groupId>com.github.eirslett</groupId>
+                <artifactId>frontend-maven-plugin</artifactId>
+                <version>1.15.0</version>
+                <configuration>
+                    <workingDirectory>web</workingDirectory>
+                    <nodeVersion>v20.12.2</nodeVersion>
+                    <skip>${frontend.skip}</skip>
+                </configuration>
+                <executions>
+                    <execution>
+                        <id>install-node-and-npm</id>
+                        <goals>
+                            <goal>install-node-and-npm</goal>
+                        </goals>
+                    </execution>
+                    <execution>
+                        <id>npm-ci</id>
+                        <goals>
+                            <goal>npm</goal>
+                        </goals>
+                        <configuration>
+                            <arguments>ci</arguments>
+                        </configuration>
+                    </execution>
+                    <execution>
+                        <id>npm-build</id>
+                        <goals>
+                            <goal>npm</goal>
+                        </goals>
+                        <configuration>
+                            <arguments>run build</arguments>
+                        </configuration>
+                    </execution>
+                </executions>
+            </plugin>
+        </plugins>
+    </build>
+
+    <!-- ==================== 发布打包 profile ====================
+         命令：mvn -o clean package -Pdist -Dfrontend.skip=true
+         用 maven-jar-plugin 的 <excludes> 把 templates/ 挡在 jar 外面：发布包里
+         templates 是 exe 旁的外部目录，不进 jar。原因两个：
+           1) 620 个图片文件（10.2MB）在 jar 里等于重复一份，白白撑大体积；
+           2) OverlayWindow#loadPortraitImage 走 classpath 优先，jar 里若有
+              templates 会让用户「外部放图覆盖」失效。
+         spring-boot 的 repackage 只是重组 jar-plugin 的产物，所以这里排除一次即可；
+         不用 antrun（离线环境 antrun 的依赖不在本地仓库，会编不过）。
+         dist 目录（jar + jre + templates + 启动.bat + 说明）由 build-dist.ps1 组装。 -->
+    <profiles>
+        <profile>
+            <id>dist</id>
+            <build>
+                <plugins>
+                    <plugin>
+                        <groupId>org.apache.maven.plugins</groupId>
+                        <artifactId>maven-jar-plugin</artifactId>
+                        <configuration>
+                            <excludes>
+                                <exclude>templates/**</exclude>
+                            </excludes>
+                        </configuration>
+                    </plugin>
+                </plugins>
+            </build>
+        </profile>
+    </profiles>
+</project>

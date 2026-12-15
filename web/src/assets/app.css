@@ -1,0 +1,485 @@
+/* Wuwa Rotation Helper 全局样式：Naive UI 暗色底 + 少量布局工具类 + 深色数据表 */
+
+:root {
+  --wv-primary: #00c8b4;
+  --wv-bg: #101014;
+  --wv-border: rgba(255, 255, 255, 0.1);
+  --wv-text-2: rgba(255, 255, 255, 0.45);
+}
+
+/* 始终预留纵向滚动条槽位：页面长短不同时，居中的导航与内容不会左右跳动 */
+html {
+  scrollbar-gutter: stable;
+}
+
+/*
+ * Naive UI 打开弹窗时会锁 html 滚动，并按“内宽 - offsetWidth”给 html 加 margin-right
+ * 来补偿滚动条宽度。这里已经用 scrollbar-gutter 预留了槽位，槽位不会随 overflow:hidden
+ * 消失，再补偿一次就会把整页向左推，表现为弹窗出现时背景横向跳动。
+ * 因此只在支持 scrollbar-gutter 的浏览器里把 Naive 的补偿归零；不支持的旧浏览器仍走它的 JS 补偿。
+ */
+@supports (scrollbar-gutter: stable) {
+  html {
+    margin-right: 0 !important;
+  }
+}
+
+body {
+  font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+  background: var(--wv-bg);
+  color: rgba(255, 255, 255, 0.82);
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* ─── 顶部导航 ─────────────────────────────── */
+.app-nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(16, 16, 20, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--wv-border);
+}
+.app-nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 0 20px;
+  height: 54px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--wv-primary);
+  white-space: nowrap;
+}
+.brand-logo {
+  display: block;
+  width: 30px;
+  height: 30px;
+  filter: drop-shadow(0 0 6px rgba(150, 168, 240, 0.4));
+}
+
+/* 导航 tab：使用中的页面是带描边的主色胶囊，未选中只有悬停反馈 */
+.nav-sep {
+  width: 1px;
+  height: 16px;
+  background: rgba(255, 255, 255, 0.09);
+}
+.nav-tabs {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-left: -2px;
+}
+.nav-tab {
+  padding: 6px 12px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14px;
+  line-height: 20px;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: color 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+.nav-tab:hover {
+  color: rgba(255, 255, 255, 0.92);
+  background: rgba(255, 255, 255, 0.05);
+}
+.nav-tab:focus-visible {
+  outline: 1px solid rgba(0, 200, 180, 0.5);
+  outline-offset: 1px;
+}
+.nav-tab.active,
+.nav-tab.active:hover {
+  color: var(--wv-primary);
+  background: rgba(0, 200, 180, 0.13);
+  border-color: rgba(0, 200, 180, 0.34);
+  box-shadow: 0 0 14px -8px var(--wv-primary);
+}
+
+/* ─── 页面容器 ─────────────────────────────── */
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 20px;
+}
+.page-wide {
+  padding: 12px 20px;
+}
+
+/* ─── 页头横幅：图标 + 标题/说明 + 右侧操作 ───
+   轴管理 / 资源管理 / 日志 共用。整块做成和编辑器 section-card
+   同一套描边与底色，标题和按钮不再“浮”在背景上。 */
+.page-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
+  flex-wrap: wrap;
+  flex: 0 0 auto;
+  margin-bottom: 18px;
+  padding: 16px 20px 16px 22px;
+  overflow: hidden;
+  border: 1px solid var(--wv-border);
+  border-radius: 12px;
+  background:
+    linear-gradient(
+      112deg,
+      rgba(0, 200, 180, 0.1) 0%,
+      rgba(0, 200, 180, 0.03) 38%,
+      rgba(255, 255, 255, 0.03) 100%
+    );
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+/* 左侧主色竖条 */
+.page-hero::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 16px;
+  bottom: 16px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: linear-gradient(180deg, #56e8d8, var(--wv-primary));
+  box-shadow: 0 0 14px rgba(0, 200, 180, 0.55);
+}
+/* 右上柔光，给横幅一点层次 */
+.page-hero::after {
+  content: "";
+  position: absolute;
+  top: -90px;
+  right: -60px;
+  width: 240px;
+  height: 240px;
+  background: radial-gradient(
+    circle,
+    rgba(0, 200, 180, 0.16),
+    transparent 68%
+  );
+  pointer-events: none;
+}
+.page-hero-main {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+}
+.page-hero h4 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.page-sub {
+  margin: 5px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: var(--wv-text-2);
+}
+.page-sub b {
+  color: rgba(255, 255, 255, 0.86);
+  font-weight: 600;
+}
+.page-hero-actions {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+/* 区块标题行：标题 + 计数胶囊 + 右侧延伸细线（列表上方） */
+.block-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 12px;
+}
+.block-title {
+  flex: 0 0 auto;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: rgba(255, 255, 255, 0.72);
+}
+.block-count {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: var(--wv-primary);
+  background: rgba(0, 200, 180, 0.12);
+  border: 1px solid rgba(0, 200, 180, 0.28);
+}
+.block-head::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.12),
+    rgba(255, 255, 255, 0)
+  );
+}
+
+/* 小节头（标题左、按钮右） */
+.head-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+/* ─── 通用间距/布局 ────────────────────────── */
+.mb-1 {
+  margin-bottom: 4px;
+}
+.mb-2 {
+  margin-bottom: 8px;
+}
+.mb-3 {
+  margin-bottom: 12px;
+}
+.mb-4 {
+  margin-bottom: 16px;
+}
+.mt-2 {
+  margin-top: 8px;
+}
+.mt-3 {
+  margin-top: 12px;
+}
+.d-flex {
+  display: flex;
+}
+.gap-1 {
+  gap: 4px;
+}
+.gap-2 {
+  gap: 8px;
+}
+.gap-3 {
+  gap: 16px;
+}
+.flex-wrap {
+  flex-wrap: wrap;
+}
+.between {
+  justify-content: space-between;
+}
+.center {
+  align-items: center;
+}
+.grow {
+  flex: 1;
+}
+.text-center {
+  text-align: center;
+}
+.muted {
+  color: var(--wv-text-2);
+}
+.small {
+  font-size: 12px;
+}
+.text-danger {
+  color: #ff6b6b;
+}
+.text-success {
+  color: #63e6be;
+}
+
+/* ─── 卡片网格 ─────────────────────────────── */
+.grid-auto {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 16px;
+}
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 16px;
+}
+
+/* 空状态/加载提示（在网格里占满整行） */
+.empty-hint {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.35);
+  padding: 40px 0;
+  font-size: 13px;
+}
+
+/* ─── 深色数据表 ───────────────────────────── */
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.data-table th {
+  text-align: left;
+  padding: 8px 10px;
+  color: var(--wv-text-2);
+  font-weight: 600;
+  border-bottom: 1px solid var(--wv-border);
+  white-space: nowrap;
+}
+.data-table td {
+  padding: 8px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  vertical-align: middle;
+}
+.data-table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+.table-wrap {
+  overflow-x: auto;
+  margin-bottom: 12px;
+}
+
+/* ─── kbd 按键 ─────────────────────────────── */
+kbd {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 4px;
+  /* Consolas 无中文字形：中文键名回落到界面字体，避免显示成宋体 */
+  font-family: Consolas, "Microsoft YaHei", "PingFang SC", sans-serif;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--wv-border);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, 0.4);
+}
+.kbd-big {
+  padding: 6px 16px;
+  font-size: 20px;
+  font-weight: 700;
+  background: var(--wv-primary);
+  color: #000;
+  border: none;
+}
+
+/* ─── 日志 / JSON 预览块 ───────────────────── */
+.log-box,
+.json-box {
+  margin: 0;
+  padding: 12px;
+  border-radius: 8px;
+  background: #0a0a0e;
+  border: 1px solid var(--wv-border);
+  color: rgba(255, 255, 255, 0.75);
+  font-family: Consolas, monospace;
+  font-size: 12px;
+  line-height: 1.6;
+}
+.log-box {
+  max-height: 300px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+}
+.json-box {
+  max-height: 400px;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  word-break: break-all;
+}
+
+/* ─── 当前动作呼吸灯（ConsoleView 用） ─────── */
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* ─── 弹窗 / 对话框 ─────────────────────────── */
+/* 与页面同一套表面语言：深色底 + 1px 描边，主色只作为左上角的一层柔光铺在整个弹窗上，
+   页头不再单独成条，所以标题和内容是同一块表面 */
+.n-modal-mask {
+  background: rgba(8, 9, 12, 0.45) !important;
+  backdrop-filter: blur(3px);
+}
+.n-card.n-modal,
+.n-dialog {
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.6) !important;
+  background-image: radial-gradient(
+    120% 100% at 0% 0%,
+    rgba(0, 200, 180, 0.08),
+    rgba(0, 200, 180, 0.02) 46%,
+    transparent 68%
+  );
+}
+.n-card.n-modal > .n-card-header {
+  padding: 18px 22px 8px !important;
+  border-bottom: 0;
+  background: transparent;
+}
+.n-card.n-modal > .n-card-header .n-card-header__main {
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+.n-card.n-modal > .n-card__content {
+  padding: 14px 22px 10px !important;
+}
+.n-card.n-modal > .n-card__footer {
+  padding: 12px 22px 16px !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+.n-dialog .n-dialog__title {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* 弹窗里的输入框：Naive 默认色是比卡片更亮的灰，压在深色弹窗上会「浮起来」，
+   这里改成半透明白，让输入框和弹窗表面是同一层 */
+.n-card.n-modal .n-input,
+.n-dialog .n-input {
+  --n-color: rgba(255, 255, 255, 0.05) !important;
+  --n-color-focus: rgba(255, 255, 255, 0.07) !important;
+  --n-border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  --n-border-hover: 1px solid rgba(255, 255, 255, 0.2) !important;
+  --n-border-focus: 1px solid var(--wv-primary) !important;
+  --n-placeholder-color: rgba(255, 255, 255, 0.34) !important;
+}
+
+/* ─── 细滚动条 ─────────────────────────────── */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
