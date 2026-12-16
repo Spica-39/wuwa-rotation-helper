@@ -1,4 +1,4 @@
-#Requires -Version 5.1
+﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
     构建 Wuwa Rotation Helper 的 Windows 免安装分发包（zip）。
