@@ -1,0 +1,56 @@
+{
+  "id": "Verina",
+  "nameCn": "维里奈",
+  "nameEn": "Verina",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Verina_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Verina/Verina_Head_BGR.png",
+      "maskFilePath": "characters/Verina/Verina_Head_mask.png",
+      "originFilePath": "characters/Verina/Verina_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Verina-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Verina/Verina-E_white.png",
+      "maskFilePath": "characters/Verina/Verina-E_mask.png",
+      "originFilePath": "characters/Verina/Verina-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Verina-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Verina/Verina-R-ENH_white.png",
+      "maskFilePath": "characters/Verina/Verina-R-ENH_mask.png",
+      "originFilePath": "characters/Verina/Verina-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

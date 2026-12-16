@@ -1,0 +1,104 @@
+{
+  "id": "Buling",
+  "nameCn": "卜灵",
+  "nameEn": "Buling",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Buling_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Buling/Buling_Head_BGR.png",
+      "maskFilePath": "characters/Buling/Buling_Head_mask.png",
+      "originFilePath": "characters/Buling/Buling_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Buling-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Buling/Buling-E_white.png",
+      "maskFilePath": "characters/Buling/Buling-E_mask.png",
+      "originFilePath": "characters/Buling/Buling-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Buling-HA-ENH-BLUE",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Buling/Buling-HA-ENH-BLUE_white.png",
+      "maskFilePath": "characters/Buling/Buling-HA-ENH-BLUE_mask.png",
+      "originFilePath": "characters/Buling/Buling-HA-ENH-BLUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Buling-HA-ENH-YELLOW",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Buling/Buling-HA-ENH-YELLOW_white.png",
+      "maskFilePath": "characters/Buling/Buling-HA-ENH-YELLOW_mask.png",
+      "originFilePath": "characters/Buling/Buling-HA-ENH-YELLOW.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Buling-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Buling/Buling-R_white.png",
+      "maskFilePath": "characters/Buling/Buling-R_mask.png",
+      "originFilePath": "characters/Buling/Buling-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Buling-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Buling/Buling-R-ENH_white.png",
+      "maskFilePath": "characters/Buling/Buling-R-ENH_mask.png",
+      "originFilePath": "characters/Buling/Buling-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

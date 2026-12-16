@@ -1,0 +1,120 @@
+{
+  "id": "RoverDark",
+  "nameCn": "漂泊者·湮灭",
+  "nameEn": "RoverDark",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "RoverDark_Head_F",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/RoverDark/RoverDark_Head_F_BGR.png",
+      "maskFilePath": "characters/RoverDark/RoverDark_Head_F_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark_Head_F.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "远方旅人-女",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark_Head_F_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-女",
+      "bgrFilePath": "characters/RoverDark/RoverDark_Head_F_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverDark/RoverDark_Head_F_XHYM_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark_Head_F_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark_Head_M",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-男",
+      "bgrFilePath": "characters/RoverDark/RoverDark_Head_M_BGR.png",
+      "maskFilePath": "characters/RoverDark/RoverDark_Head_M_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark_Head_M.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark_Head_M_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-男",
+      "bgrFilePath": "characters/RoverDark/RoverDark_Head_M_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverDark/RoverDark_Head_M_XHYM_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark_Head_M_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverDark/RoverDark-E_white.png",
+      "maskFilePath": "characters/RoverDark/RoverDark-E_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark-E-IN_DARK",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverDark/RoverDark-E-IN_DARK_white.png",
+      "maskFilePath": "characters/RoverDark/RoverDark-E-IN_DARK_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark-E-IN_DARK.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverDark-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/RoverDark/RoverDark-R_white.png",
+      "maskFilePath": "characters/RoverDark/RoverDark-R_mask.png",
+      "originFilePath": "characters/RoverDark/RoverDark-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

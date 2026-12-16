@@ -1,0 +1,200 @@
+{
+  "id": "Hsin",
+  "nameCn": "心",
+  "nameEn": "Hsin",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Hsin_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Hsin/Hsin_Head_BGR.png",
+      "maskFilePath": "characters/Hsin/Hsin_Head_mask.png",
+      "originFilePath": "characters/Hsin/Hsin_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-A-IN_HU",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Hsin/Hsin-A-IN_HU_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-A-IN_HU_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-A-IN_HU.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-A-IN_TYZJ",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Hsin/Hsin-A-IN_TYZJ_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-A-IN_TYZJ_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-A-IN_TYZJ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-E-ENH-FULL_ENERGY_IN_ZSX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hsin/Hsin-E-ENH-FULL_ENERGY_IN_ZSX_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-E-ENH-FULL_ENERGY_IN_ZSX_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-E-ENH-FULL_ENERGY_IN_ZSX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-E-IN_ZSX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hsin/Hsin-E-IN_ZSX_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-E-IN_ZSX_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-E-IN_ZSX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-E-TO_HU",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hsin/Hsin-E-TO_HU_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-E-TO_HU_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-E-TO_HU.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-E-TO_MAN",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hsin/Hsin-E-TO_MAN_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-E-TO_MAN_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-E-TO_MAN.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-HA-ENH-FULL_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-HA-ENH-FULL_ENERGY_IN_TYZJ",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY_IN_TYZJ_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY_IN_TYZJ_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-HA-ENH-FULL_ENERGY_IN_TYZJ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-R-CHANGE",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Hsin/Hsin-R-CHANGE_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-R-CHANGE_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-R-CHANGE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-R-ENH-IN_TYZJ",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Hsin/Hsin-R-ENH-IN_TYZJ_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-R-ENH-IN_TYZJ_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-R-ENH-IN_TYZJ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hsin-R-ENH-IN_YSX",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Hsin/Hsin-R-ENH-IN_YSX_white.png",
+      "maskFilePath": "characters/Hsin/Hsin-R-ENH-IN_YSX_mask.png",
+      "originFilePath": "characters/Hsin/Hsin-R-ENH-IN_YSX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

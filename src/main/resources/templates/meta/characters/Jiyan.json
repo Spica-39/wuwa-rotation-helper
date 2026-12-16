@@ -1,0 +1,72 @@
+{
+  "id": "Jiyan",
+  "nameCn": "忌炎",
+  "nameEn": "Jiyan",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Jiyan_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Jiyan/Jiyan_Head_BGR.png",
+      "maskFilePath": "characters/Jiyan/Jiyan_Head_mask.png",
+      "originFilePath": "characters/Jiyan/Jiyan_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jiyan-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jiyan/Jiyan-E_white.png",
+      "maskFilePath": "characters/Jiyan/Jiyan-E_mask.png",
+      "originFilePath": "characters/Jiyan/Jiyan-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jiyan-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Jiyan/Jiyan-R-ENH_white.png",
+      "maskFilePath": "characters/Jiyan/Jiyan-R-ENH_mask.png",
+      "originFilePath": "characters/Jiyan/Jiyan-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jiyan-R-ENH-OVER_HALF_ENERGY",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Jiyan/Jiyan-R-ENH-OVER_HALF_ENERGY_white.png",
+      "maskFilePath": "characters/Jiyan/Jiyan-R-ENH-OVER_HALF_ENERGY_mask.png",
+      "originFilePath": "characters/Jiyan/Jiyan-R-ENH-OVER_HALF_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

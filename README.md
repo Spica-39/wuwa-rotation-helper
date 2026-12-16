@@ -138,4 +138,4 @@ SmartScreen 可选择「更多信息 → 仍要运行」；杀毒软件误报请
 
 主要第三方依赖：Spring Boot、OpenCV / JavaCV（Apache-2.0）、JNA（LGPL）等，分别适用其自身许可证并与 AGPL-3.0 兼容。发布包内附带的 JRE 不属于本项目的版权作品，适用其自身许可。
 
-本仓库只包含程序源码与前端源码；角色识别素材与初始配置模板（`src/main/resources/templates/`）由本地维护、不提交到仓库，随 Release 发布包提供，其权利归属与使用限制见发布包内 `templates/NOTICE.txt`。从源码打包前需先补齐该目录，并确保已生成前端构建产物 `src/main/resources/static/index.html`。
+本仓库包含程序源码、前端源码，以及 `src/main/resources/templates/meta/` 下的角色 / 声骸档案 JSON（由作者整理、随仓库版本管理）；图片识别素材与初始配置模板的其余部分（`src/main/resources/templates/` 中 `meta/` 以外的内容）由本地维护、不提交到仓库，随 Release 发布包提供，其权利归属与使用限制见发布包内 `templates/NOTICE.txt`。从源码打包前需先补齐这些图片素材，并确保已生成前端构建产物 `src/main/resources/static/index.html`。

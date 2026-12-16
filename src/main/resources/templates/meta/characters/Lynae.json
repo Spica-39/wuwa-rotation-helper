@@ -1,0 +1,152 @@
+{
+  "id": "Lynae",
+  "nameCn": "琳奈",
+  "nameEn": "Lynae",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Lynae_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lynae/Lynae_Head_BGR.png",
+      "maskFilePath": "characters/Lynae/Lynae_Head_mask.png",
+      "originFilePath": "characters/Lynae/Lynae_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae_Head_BHT",
+      "kind": "PORTRAIT",
+      "nameCn": "薄荷糖",
+      "bgrFilePath": "characters/Lynae/Lynae_Head_BHT_BGR.png",
+      "maskFilePath": "characters/Lynae/Lynae_Head_BHT_mask.png",
+      "originFilePath": "characters/Lynae/Lynae_Head_BHT.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-A-ENH-IN_QCXY_THREE_JUMP",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Lynae/Lynae-A-ENH-IN_QCXY_THREE_JUMP_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-A-ENH-IN_QCXY_THREE_JUMP_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-A-ENH-IN_QCXY_THREE_JUMP.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-A-ENH-R_FINISH",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Lynae/Lynae-A-ENH-R_FINISH_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-A-ENH-R_FINISH_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-A-ENH-R_FINISH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-A-IN_QCXY",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Lynae/Lynae-A-IN_QCXY_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-A-IN_QCXY_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-A-IN_QCXY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lynae/Lynae-E_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-E_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-HA-ENH-IN_GXCY_TO_QCXY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Lynae/Lynae-HA-ENH-IN_GXCY_TO_QCXY_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-HA-ENH-IN_GXCY_TO_QCXY_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-HA-ENH-IN_GXCY_TO_QCXY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-JUMP-IN_QCXY",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/Lynae/Lynae-JUMP-IN_QCXY_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-JUMP-IN_QCXY_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-JUMP-IN_QCXY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lynae-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lynae/Lynae-R-ENH_white.png",
+      "maskFilePath": "characters/Lynae/Lynae-R-ENH_mask.png",
+      "originFilePath": "characters/Lynae/Lynae-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

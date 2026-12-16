@@ -1,0 +1,72 @@
+{
+  "id": "Changli",
+  "nameCn": "长离",
+  "nameEn": "Changli",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Changli_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Changli/Changli_Head_BGR.png",
+      "maskFilePath": "characters/Changli/Changli_Head_mask.png",
+      "originFilePath": "characters/Changli/Changli_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Changli_Head_GZNF",
+      "kind": "PORTRAIT",
+      "nameCn": "桂枝宁芙",
+      "bgrFilePath": "characters/Changli/Changli_Head_GZNF_BGR.png",
+      "maskFilePath": "characters/Changli/Changli_Head_GZNF_mask.png",
+      "originFilePath": "characters/Changli/Changli_Head_GZNF.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Changli-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Changli/Changli-E_white.png",
+      "maskFilePath": "characters/Changli/Changli-E_mask.png",
+      "originFilePath": "characters/Changli/Changli-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Changli-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Changli/Changli-R-ENH_white.png",
+      "maskFilePath": "characters/Changli/Changli-R-ENH_mask.png",
+      "originFilePath": "characters/Changli/Changli-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

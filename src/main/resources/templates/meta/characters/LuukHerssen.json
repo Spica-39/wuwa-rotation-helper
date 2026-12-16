@@ -1,0 +1,200 @@
+{
+  "id": "LuukHerssen",
+  "nameCn": "陆·赫斯",
+  "nameEn": "LuukHerssen",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "LuukHerssen_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen_Head_BGR.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen_Head_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-A_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-A_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-A-4A_IN_AIR",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-A-4A_IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-A-4A_IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-A-4A_IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-A-ENH-FINAL",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-FINAL_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-FINAL_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-FINAL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-A-ENH-IN_AIR",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-A-ENH-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-A-IN_AIR",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-A-IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-A-IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-A-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-E_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-E_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-E-ENH-2-IN_AIR",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-2-IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-2-IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-2-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-E-ENH-3-IN_AIR",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-3-IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-3-IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-3-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-E-ENH-4A_OR_3A_IN_AIR",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-4A_OR_3A_IN_AIR_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-4A_OR_3A_IN_AIR_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-E-ENH-4A_OR_3A_IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-JUMP",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-JUMP_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-JUMP_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-JUMP.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "LuukHerssen-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/LuukHerssen/LuukHerssen-R-ENH_white.png",
+      "maskFilePath": "characters/LuukHerssen/LuukHerssen-R-ENH_mask.png",
+      "originFilePath": "characters/LuukHerssen/LuukHerssen-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

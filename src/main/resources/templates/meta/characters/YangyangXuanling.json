@@ -1,0 +1,168 @@
+{
+  "id": "YangyangXuanling",
+  "nameCn": "秧秧·玄翎",
+  "nameEn": "YangyangXuanling",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "YangyangXuanling_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling_Head_BGR.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling_Head_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-A-2-IN_YJS",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-A-2-IN_YJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-A-2-IN_YJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-A-2-IN_YJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-A-3-IN_YJS",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-A-3-IN_YJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-A-3-IN_YJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-A-3-IN_YJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-A-IN_YJS",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-A-IN_YJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-A-IN_YJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-A-IN_YJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-E-IN_CJS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-E-IN_CJS_COST_FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS_COST_FULL_ENERGY_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS_COST_FULL_ENERGY_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_CJS_COST_FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-E-IN_YJS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-E-IN_YJS_COST_FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS_COST_FULL_ENERGY_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS_COST_FULL_ENERGY_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-E-IN_YJS_COST_FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-HA-IN_CJS",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-HA-IN_CJS_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-HA-IN_CJS_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-HA-IN_CJS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "YangyangXuanling-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/YangyangXuanling/YangyangXuanling-R-ENH_white.png",
+      "maskFilePath": "characters/YangyangXuanling/YangyangXuanling-R-ENH_mask.png",
+      "originFilePath": "characters/YangyangXuanling/YangyangXuanling-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "id": "Phoebe",
+  "nameCn": "菲比",
+  "nameEn": "Phoebe",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Phoebe_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Phoebe/Phoebe_Head_BGR.png",
+      "maskFilePath": "characters/Phoebe/Phoebe_Head_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Phoebe-A-BLUE_TYPE",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Phoebe/Phoebe-A-BLUE_TYPE_white.png",
+      "maskFilePath": "characters/Phoebe/Phoebe-A-BLUE_TYPE_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe-A-BLUE_TYPE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Phoebe-A-YELLOW_TYPE",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Phoebe/Phoebe-A-YELLOW_TYPE_white.png",
+      "maskFilePath": "characters/Phoebe/Phoebe-A-YELLOW_TYPE_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe-A-YELLOW_TYPE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Phoebe-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Phoebe/Phoebe-E-1_white.png",
+      "maskFilePath": "characters/Phoebe/Phoebe-E-1_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Phoebe-E-2",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Phoebe/Phoebe-E-2_white.png",
+      "maskFilePath": "characters/Phoebe/Phoebe-E-2_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe-E-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Phoebe-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Phoebe/Phoebe-R-ENH_white.png",
+      "maskFilePath": "characters/Phoebe/Phoebe-R-ENH_mask.png",
+      "originFilePath": "characters/Phoebe/Phoebe-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

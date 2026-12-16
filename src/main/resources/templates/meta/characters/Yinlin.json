@@ -1,0 +1,56 @@
+{
+  "id": "Yinlin",
+  "nameCn": "吟霖",
+  "nameEn": "Yinlin",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Yinlin_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Yinlin/Yinlin_Head_BGR.png",
+      "maskFilePath": "characters/Yinlin/Yinlin_Head_mask.png",
+      "originFilePath": "characters/Yinlin/Yinlin_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yinlin-E-CAN_TWO_PRESS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Yinlin/Yinlin-E-CAN_TWO_PRESS_white.png",
+      "maskFilePath": "characters/Yinlin/Yinlin-E-CAN_TWO_PRESS_mask.png",
+      "originFilePath": "characters/Yinlin/Yinlin-E-CAN_TWO_PRESS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yinlin-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Yinlin/Yinlin-R_white.png",
+      "maskFilePath": "characters/Yinlin/Yinlin-R_mask.png",
+      "originFilePath": "characters/Yinlin/Yinlin-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

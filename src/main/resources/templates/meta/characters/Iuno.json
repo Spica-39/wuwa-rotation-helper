@@ -1,0 +1,152 @@
+{
+  "id": "Iuno",
+  "nameCn": "尤诺",
+  "nameEn": "Iuno",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Iuno_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Iuno/Iuno_Head_BGR.png",
+      "maskFilePath": "characters/Iuno/Iuno_Head_mask.png",
+      "originFilePath": "characters/Iuno/Iuno_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Iuno/Iuno-E-1_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-E-1_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-E-ENH-E1_OR_3A-TO_XIANYUE",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Iuno/Iuno-E-ENH-E1_OR_3A-TO_XIANYUE_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-E-ENH-E1_OR_3A-TO_XIANYUE_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-E-ENH-E1_OR_3A-TO_XIANYUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-E-IN_XIANYUE",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Iuno/Iuno-E-IN_XIANYUE_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-E-IN_XIANYUE_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-E-IN_XIANYUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-E-IN_XINYUE",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Iuno/Iuno-E-IN_XINYUE_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-E-IN_XINYUE_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-E-IN_XINYUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-HA-ENH-FULL",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Iuno/Iuno-HA-ENH-FULL_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-HA-ENH-FULL_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-HA-ENH-FULL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-JUMP-ENH-TO_XINYUE",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/Iuno/Iuno-JUMP-ENH-TO_XINYUE_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-JUMP-ENH-TO_XINYUE_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-JUMP-ENH-TO_XINYUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-JUMP-TO_XIANYUE",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/Iuno/Iuno-JUMP-TO_XIANYUE_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-JUMP-TO_XIANYUE_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-JUMP-TO_XIANYUE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Iuno-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Iuno/Iuno-R-ENH_white.png",
+      "maskFilePath": "characters/Iuno/Iuno-R-ENH_mask.png",
+      "originFilePath": "characters/Iuno/Iuno-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "Cartethyia",
+  "nameCn": "卡提希娅",
+  "nameEn": "Cartethyia",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Cartethyia_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia_Head_BGR.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia_Head_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-E-1-IN_DAKA",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-E-1-IN_DAKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-E-1-IN_DAKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-E-1-IN_DAKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-E-2-IN_DAKA",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-E-2-IN_DAKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-E-2-IN_DAKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-E-2-IN_DAKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-E-IN_XIAOKA",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-E-IN_XIAOKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-E-IN_XIAOKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-E-IN_XIAOKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-R-ENH-IN_DAKA",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-R-ENH-IN_DAKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-R-ENH-IN_DAKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-R-ENH-IN_DAKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-R-ENH-TO_DAKA",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-R-ENH-TO_DAKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-R-ENH-TO_DAKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-R-ENH-TO_DAKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cartethyia-R-TO_XIAOKA",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Cartethyia/Cartethyia-R-TO_XIAOKA_white.png",
+      "maskFilePath": "characters/Cartethyia/Cartethyia-R-TO_XIAOKA_mask.png",
+      "originFilePath": "characters/Cartethyia/Cartethyia-R-TO_XIAOKA.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

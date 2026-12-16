@@ -1,0 +1,88 @@
+{
+  "id": "Brant",
+  "nameCn": "布兰特",
+  "nameEn": "Brant",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Brant_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Brant/Brant_Head_BGR.png",
+      "maskFilePath": "characters/Brant/Brant_Head_mask.png",
+      "originFilePath": "characters/Brant/Brant_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Brant-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Brant/Brant-E_white.png",
+      "maskFilePath": "characters/Brant/Brant-E_mask.png",
+      "originFilePath": "characters/Brant/Brant-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Brant-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Brant/Brant-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Brant/Brant-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Brant/Brant-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Brant-E-IN_JUMP",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Brant/Brant-E-IN_JUMP_white.png",
+      "maskFilePath": "characters/Brant/Brant-E-IN_JUMP_mask.png",
+      "originFilePath": "characters/Brant/Brant-E-IN_JUMP.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Brant-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Brant/Brant-R-ENH_white.png",
+      "maskFilePath": "characters/Brant/Brant-R-ENH_mask.png",
+      "originFilePath": "characters/Brant/Brant-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

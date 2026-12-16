@@ -1,0 +1,184 @@
+{
+  "id": "Hiyuki",
+  "nameCn": "绯雪",
+  "nameEn": "Hiyuki",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Hiyuki_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki_Head_BGR.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki_Head_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki_Head_YCS",
+      "kind": "PORTRAIT",
+      "nameCn": "月沉霜",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki_Head_YCS_BGR.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki_Head_YCS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki_Head_YCS.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-A-JH",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-A-JH_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-A-JH_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-A-JH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-DODGE-ENH",
+      "kind": "DODGE",
+      "nameCn": "S",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-DODGE-ENH_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-DODGE-ENH_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-DODGE-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "S",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-E_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-E_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-E-1-YQS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-E-1-YQS_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-E-1-YQS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-E-1-YQS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-E-2-YQS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-E-2-YQS_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-E-2-YQS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-E-2-YQS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-HA-ENH",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-HA-ENH_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-HA-ENH_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-HA-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-HA-YQS",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-HA-YQS_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-HA-YQS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-HA-YQS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-R-TO_YQS",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-R-TO_YQS_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-R-TO_YQS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-R-TO_YQS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Hiyuki-R-YQS",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Hiyuki/Hiyuki-R-YQS_white.png",
+      "maskFilePath": "characters/Hiyuki/Hiyuki-R-YQS_mask.png",
+      "originFilePath": "characters/Hiyuki/Hiyuki-R-YQS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

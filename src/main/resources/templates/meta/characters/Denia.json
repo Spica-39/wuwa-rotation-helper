@@ -1,0 +1,120 @@
+{
+  "id": "Denia",
+  "nameCn": "达妮娅",
+  "nameEn": "Denia",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Denia_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Denia/Denia_Head_BGR.png",
+      "maskFilePath": "characters/Denia/Denia_Head_mask.png",
+      "originFilePath": "characters/Denia/Denia_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-E-1-HAVE_AH_IN_HMZX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Denia/Denia-E-1-HAVE_AH_IN_HMZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-E-1-HAVE_AH_IN_HMZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-E-1-HAVE_AH_IN_HMZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-E-2-HAVE_AH_IN_HMZX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Denia/Denia-E-2-HAVE_AH_IN_HMZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-E-2-HAVE_AH_IN_HMZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-E-2-HAVE_AH_IN_HMZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-E-IN_BJZX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Denia/Denia-E-IN_BJZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-E-IN_BJZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-E-IN_BJZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-E-IN_HMZX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Denia/Denia-E-IN_HMZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-E-IN_HMZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-E-IN_HMZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-R-ENH-IN_HMZX",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Denia/Denia-R-ENH-IN_HMZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-R-ENH-IN_HMZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-R-ENH-IN_HMZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Denia-R-ENH-TO_HMZX",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Denia/Denia-R-ENH-TO_HMZX_white.png",
+      "maskFilePath": "characters/Denia/Denia-R-ENH-TO_HMZX_mask.png",
+      "originFilePath": "characters/Denia/Denia-R-ENH-TO_HMZX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

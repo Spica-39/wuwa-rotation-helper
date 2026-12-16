@@ -1,0 +1,56 @@
+{
+  "id": "Yangyang",
+  "nameCn": "秧秧",
+  "nameEn": "Yangyang",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Yangyang_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Yangyang/Yangyang_Head_BGR.png",
+      "maskFilePath": "characters/Yangyang/Yangyang_Head_mask.png",
+      "originFilePath": "characters/Yangyang/Yangyang_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yangyang-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Yangyang/Yangyang-E_white.png",
+      "maskFilePath": "characters/Yangyang/Yangyang-E_mask.png",
+      "originFilePath": "characters/Yangyang/Yangyang-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yangyang-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Yangyang/Yangyang-R_white.png",
+      "maskFilePath": "characters/Yangyang/Yangyang-R_mask.png",
+      "originFilePath": "characters/Yangyang/Yangyang-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

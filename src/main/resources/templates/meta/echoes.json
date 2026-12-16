@@ -1,0 +1,676 @@
+[ {
+  "id" : "AiShengZhi",
+  "kind" : "SKILL",
+  "nameCn" : "哀声鸷",
+  "bgrFilePath" : "echoes/AiShengZhi_white.png",
+  "maskFilePath" : "echoes/AiShengZhi_mask.png",
+  "originFilePath" : "echoes/AiShengZhi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "FeiLianZhiXing",
+  "kind" : "SKILL",
+  "nameCn" : "飞廉之猩",
+  "bgrFilePath" : "echoes/FeiLianZhiXing_white.png",
+  "maskFilePath" : "echoes/FeiLianZhiXing_mask.png",
+  "originFilePath" : "echoes/FeiLianZhiXing.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_DaNiYa",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·达妮娅",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_DaNiYa_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_DaNiYa_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_DaNiYa.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_FenLaiKe",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·芬莱克",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_FenLaiKe_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_FenLaiKe_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_FenLaiKe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_FuLuDeLiSi",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·芙露德莉斯",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_FuLuDeLiSi_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_FuLuDeLiSi_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_FuLuDeLiSi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_MengYanYaDang_ZhongChui",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·梦魇亚当·重锤",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_MengYanYaDang_ZhongChui_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_MengYanYaDang_ZhongChui_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_MengYanYaDang_ZhongChui.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_MingShi_LiWeiYaTan",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·鸣式·利维亚坦",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_MingShi_LiWeiYaTan_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_MingShi_LiWeiYaTan_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_MingShi_LiWeiYaTan.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_MingShi_XuZaoShenXing",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·鸣式·虚造神型",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_MingShi_XuZaoShenXing_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_MingShi_XuZaoShenXing_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_MingShi_XuZaoShenXing.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "GongMingHuiXiang_TianYanSuXin",
+  "kind" : "SKILL",
+  "nameCn" : "共鸣回响·天演溯心",
+  "bgrFilePath" : "echoes/GongMingHuiXiang_TianYanSuXin_white.png",
+  "maskFilePath" : "echoes/GongMingHuiXiang_TianYanSuXin_mask.png",
+  "originFilePath" : "echoes/GongMingHuiXiang_TianYanSuXin.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "HaiWeiXia",
+  "kind" : "SKILL",
+  "nameCn" : "海维夏",
+  "bgrFilePath" : "echoes/HaiWeiXia_white.png",
+  "maskFilePath" : "echoes/HaiWeiXia_mask.png",
+  "originFilePath" : "echoes/HaiWeiXia.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "HaiZhiNv",
+  "kind" : "SKILL",
+  "nameCn" : "海之女",
+  "bgrFilePath" : "echoes/HaiZhiNv_white.png",
+  "maskFilePath" : "echoes/HaiZhiNv_mask.png",
+  "originFilePath" : "echoes/HaiZhiNv.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "HeKaTe",
+  "kind" : "SKILL",
+  "nameCn" : "赫卡忒",
+  "bgrFilePath" : "echoes/HeKaTe_white.png",
+  "maskFilePath" : "echoes/HeKaTe_mask.png",
+  "originFilePath" : "echoes/HeKaTe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "HuiYingJunShi",
+  "kind" : "SKILL",
+  "nameCn" : "辉萤军势",
+  "bgrFilePath" : "echoes/HuiYingJunShi_white.png",
+  "maskFilePath" : "echoes/HuiYingJunShi_mask.png",
+  "originFilePath" : "echoes/HuiYingJunShi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "JuXieJiOu",
+  "kind" : "SKILL",
+  "nameCn" : "聚械机偶",
+  "bgrFilePath" : "echoes/JuXieJiOu_white.png",
+  "maskFilePath" : "echoes/JuXieJiOu_mask.png",
+  "originFilePath" : "echoes/JuXieJiOu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "Jue",
+  "kind" : "SKILL",
+  "nameCn" : "角",
+  "bgrFilePath" : "echoes/Jue_white.png",
+  "maskFilePath" : "echoes/Jue_mask.png",
+  "originFilePath" : "echoes/Jue.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "LiaoZhaoZhiQi",
+  "kind" : "SKILL",
+  "nameCn" : "燎照之骑",
+  "bgrFilePath" : "echoes/LiaoZhaoZhiQi_white.png",
+  "maskFilePath" : "echoes/LiaoZhaoZhiQi_mask.png",
+  "originFilePath" : "echoes/LiaoZhaoZhiQi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "LuXinJiHai",
+  "kind" : "SKILL",
+  "nameCn" : "炉芯机骸",
+  "bgrFilePath" : "echoes/LuXinJiHai_white.png",
+  "maskFilePath" : "echoes/LuXinJiHai_mask.png",
+  "originFilePath" : "echoes/LuXinJiHai.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "LuoLeiLai",
+  "kind" : "SKILL",
+  "nameCn" : "罗蕾莱",
+  "bgrFilePath" : "echoes/LuoLeiLai_white.png",
+  "maskFilePath" : "echoes/LuoLeiLai_mask.png",
+  "originFilePath" : "echoes/LuoLeiLai.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_AiShengZhi",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·哀声鸷",
+  "bgrFilePath" : "echoes/MengYan_AiShengZhi_white.png",
+  "maskFilePath" : "echoes/MengYan_AiShengZhi_mask.png",
+  "originFilePath" : "echoes/MengYan_AiShengZhi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_FeiLianZhiXing",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·飞廉之猩",
+  "bgrFilePath" : "echoes/MengYan_FeiLianZhiXing_white.png",
+  "maskFilePath" : "echoes/MengYan_FeiLianZhiXing_mask.png",
+  "originFilePath" : "echoes/MengYan_FeiLianZhiXing.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_HeKaTe",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·赫卡忒",
+  "bgrFilePath" : "echoes/MengYan_HeKaTe_white.png",
+  "maskFilePath" : "echoes/MengYan_HeKaTe_mask.png",
+  "originFilePath" : "echoes/MengYan_HeKaTe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_HuiYingJunShi",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·辉萤军势",
+  "bgrFilePath" : "echoes/MengYan_HuiYingJunShi_white.png",
+  "maskFilePath" : "echoes/MengYan_HuiYingJunShi_mask.png",
+  "originFilePath" : "echoes/MengYan_HuiYingJunShi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_KaiErPi",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·凯尔匹",
+  "bgrFilePath" : "echoes/MengYan_KaiErPi_white.png",
+  "maskFilePath" : "echoes/MengYan_KaiErPi_mask.png",
+  "originFilePath" : "echoes/MengYan_KaiErPi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_LiaoZhaoZhiQi",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·燎照之骑",
+  "bgrFilePath" : "echoes/MengYan_LiaoZhaoZhiQi_white.png",
+  "maskFilePath" : "echoes/MengYan_LiaoZhaoZhiQi_mask.png",
+  "originFilePath" : "echoes/MengYan_LiaoZhaoZhiQi.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_ShuoLeiZhiLin",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·朔雷之鳞",
+  "bgrFilePath" : "echoes/MengYan_ShuoLeiZhiLin_white.png",
+  "maskFilePath" : "echoes/MengYan_ShuoLeiZhiLin_mask.png",
+  "originFilePath" : "echoes/MengYan_ShuoLeiZhiLin.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_WuChangXiongLu",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·无常凶鹭",
+  "bgrFilePath" : "echoes/MengYan_WuChangXiongLu_white.png",
+  "maskFilePath" : "echoes/MengYan_WuChangXiongLu_mask.png",
+  "originFilePath" : "echoes/MengYan_WuChangXiongLu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_WuGuanZhe",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·无冠者",
+  "bgrFilePath" : "echoes/MengYan_WuGuanZhe_white.png",
+  "maskFilePath" : "echoes/MengYan_WuGuanZhe_mask.png",
+  "originFilePath" : "echoes/MengYan_WuGuanZhe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MengYan_YunShanZhiLin",
+  "kind" : "SKILL",
+  "nameCn" : "梦魇·云闪之鳞",
+  "bgrFilePath" : "echoes/MengYan_YunShanZhiLin_white.png",
+  "maskFilePath" : "echoes/MengYan_YunShanZhiLin_mask.png",
+  "originFilePath" : "echoes/MengYan_YunShanZhiLin.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "MingZhongZhiGui",
+  "kind" : "SKILL",
+  "nameCn" : "鸣钟之龟",
+  "bgrFilePath" : "echoes/MingZhongZhiGui_white.png",
+  "maskFilePath" : "echoes/MingZhongZhiGui_mask.png",
+  "originFilePath" : "echoes/MingZhongZhiGui.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "QianKuiChongLou",
+  "kind" : "SKILL",
+  "nameCn" : "千傀重楼",
+  "bgrFilePath" : "echoes/QianKuiChongLou_white.png",
+  "maskFilePath" : "echoes/QianKuiChongLou_mask.png",
+  "originFilePath" : "echoes/QianKuiChongLou.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "RongYaoShiXiang",
+  "kind" : "SKILL",
+  "nameCn" : "荣耀狮像",
+  "bgrFilePath" : "echoes/RongYaoShiXiang_white.png",
+  "maskFilePath" : "echoes/RongYaoShiXiang_mask.png",
+  "originFilePath" : "echoes/RongYaoShiXiang.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "ShiJiLong",
+  "kind" : "SKILL",
+  "nameCn" : "蚀脊龙",
+  "bgrFilePath" : "echoes/ShiJiLong_white.png",
+  "maskFilePath" : "echoes/ShiJiLong_mask.png",
+  "originFilePath" : "echoes/ShiJiLong.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "ShuoLeiZhiLin",
+  "kind" : "SKILL",
+  "nameCn" : "朔雷之鳞",
+  "bgrFilePath" : "echoes/ShuoLeiZhiLin_white.png",
+  "maskFilePath" : "echoes/ShuoLeiZhiLin_mask.png",
+  "originFilePath" : "echoes/ShuoLeiZhiLin.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "TanXiGuLong",
+  "kind" : "SKILL",
+  "nameCn" : "叹息古龙",
+  "bgrFilePath" : "echoes/TanXiGuLong_white.png",
+  "maskFilePath" : "echoes/TanXiGuLong_mask.png",
+  "originFilePath" : "echoes/TanXiGuLong.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "TianKuiJieSha",
+  "kind" : "SKILL",
+  "nameCn" : "天傀劫煞",
+  "bgrFilePath" : "echoes/TianKuiJieSha_white.png",
+  "maskFilePath" : "echoes/TianKuiJieSha_mask.png",
+  "originFilePath" : "echoes/TianKuiJieSha.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WanELao_XiuQu",
+  "kind" : "SKILL",
+  "nameCn" : "万囮牢·朽躯",
+  "bgrFilePath" : "echoes/WanELao_XiuQu_white.png",
+  "maskFilePath" : "echoes/WanELao_XiuQu_mask.png",
+  "originFilePath" : "echoes/WanELao_XiuQu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WeiZuoDeShenWang",
+  "kind" : "SKILL",
+  "nameCn" : "伪作的神王",
+  "bgrFilePath" : "echoes/WeiZuoDeShenWang_white.png",
+  "maskFilePath" : "echoes/WeiZuoDeShenWang_mask.png",
+  "originFilePath" : "echoes/WeiZuoDeShenWang.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WuChangXiongLu",
+  "kind" : "SKILL",
+  "nameCn" : "无常凶鹭",
+  "bgrFilePath" : "echoes/WuChangXiongLu_white.png",
+  "maskFilePath" : "echoes/WuChangXiongLu_mask.png",
+  "originFilePath" : "echoes/WuChangXiongLu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WuGuanZhe",
+  "kind" : "SKILL",
+  "nameCn" : "无冠者",
+  "bgrFilePath" : "echoes/WuGuanZhe_white.png",
+  "maskFilePath" : "echoes/WuGuanZhe_mask.png",
+  "originFilePath" : "echoes/WuGuanZhe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WuGuiDeMiuWu",
+  "kind" : "SKILL",
+  "nameCn" : "无归的谬误",
+  "bgrFilePath" : "echoes/WuGuiDeMiuWu_white.png",
+  "maskFilePath" : "echoes/WuGuiDeMiuWu_mask.png",
+  "originFilePath" : "echoes/WuGuiDeMiuWu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WuMingTanSuoZhe",
+  "kind" : "SKILL",
+  "nameCn" : "无铭探索者",
+  "bgrFilePath" : "echoes/WuMingTanSuoZhe_white.png",
+  "maskFilePath" : "echoes/WuMingTanSuoZhe_mask.png",
+  "originFilePath" : "echoes/WuMingTanSuoZhe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "WuWangZhe",
+  "kind" : "SKILL",
+  "nameCn" : "无妄者",
+  "bgrFilePath" : "echoes/WuWangZhe_white.png",
+  "maskFilePath" : "echoes/WuWangZhe_mask.png",
+  "originFilePath" : "echoes/WuWangZhe.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "XinJiLeMu",
+  "kind" : "SKILL",
+  "nameCn" : "辛吉勒姆",
+  "bgrFilePath" : "echoes/XinJiLeMu_white.png",
+  "maskFilePath" : "echoes/XinJiLeMu_mask.png",
+  "originFilePath" : "echoes/XinJiLeMu.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "YiGouWuZhuang",
+  "kind" : "SKILL",
+  "nameCn" : "异构武装",
+  "bgrFilePath" : "echoes/YiGouWuZhuang_white.png",
+  "maskFilePath" : "echoes/YiGouWuZhuang_mask.png",
+  "originFilePath" : "echoes/YiGouWuZhuang.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+}, {
+  "id" : "YunShanZhiLin",
+  "kind" : "SKILL",
+  "nameCn" : "云闪之鳞",
+  "bgrFilePath" : "echoes/YunShanZhiLin_white.png",
+  "maskFilePath" : "echoes/YunShanZhiLin_mask.png",
+  "originFilePath" : "echoes/YunShanZhiLin.png",
+  "defaultRegion" : "SKILL_BAR",
+  "skillKey" : "Q",
+  "match" : {
+    "strategy" : "WHITE_MASK",
+    "confidenceThreshold" : 0.75
+  },
+  "description" : "",
+  "notes" : ""
+} ]

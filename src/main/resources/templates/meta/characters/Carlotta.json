@@ -1,0 +1,136 @@
+{
+  "id": "Carlotta",
+  "nameCn": "珂莱塔",
+  "nameEn": "Carlotta",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Carlotta_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Carlotta/Carlotta_Head_BGR.png",
+      "maskFilePath": "characters/Carlotta/Carlotta_Head_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta_Head_XRYN",
+      "kind": "PORTRAIT",
+      "nameCn": "夏日旖旎",
+      "bgrFilePath": "characters/Carlotta/Carlotta_Head_XRYN_BGR.png",
+      "maskFilePath": "characters/Carlotta/Carlotta_Head_XRYN_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta_Head_XRYN.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Carlotta/Carlotta-A_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-A_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Carlotta/Carlotta-E-1_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-E-1_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-E-2",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Carlotta/Carlotta-E-2_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-E-2_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-E-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-R-1",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Carlotta/Carlotta-R-1_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-R-1_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-R-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-R-2",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Carlotta/Carlotta-R-2_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-R-2_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-R-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Carlotta-R-A",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Carlotta/Carlotta-R-A_white.png",
+      "maskFilePath": "characters/Carlotta/Carlotta-R-A_mask.png",
+      "originFilePath": "characters/Carlotta/Carlotta-R-A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "Taoqi",
+  "nameCn": "桃祈",
+  "nameEn": "Taoqi",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "Taoqi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Taoqi/Taoqi_Head_BGR.png",
+      "maskFilePath": "characters/Taoqi/Taoqi_Head_mask.png",
+      "originFilePath": "characters/Taoqi/Taoqi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Taoqi-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Taoqi/Taoqi-E_white.png",
+      "maskFilePath": "characters/Taoqi/Taoqi-E_mask.png",
+      "originFilePath": "characters/Taoqi/Taoqi-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Taoqi-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Taoqi/Taoqi-R_white.png",
+      "maskFilePath": "characters/Taoqi/Taoqi-R_mask.png",
+      "originFilePath": "characters/Taoqi/Taoqi-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

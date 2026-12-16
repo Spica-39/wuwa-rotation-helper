@@ -1,0 +1,56 @@
+{
+  "id": "Jianxin",
+  "nameCn": "鉴心",
+  "nameEn": "Jianxin",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Jianxin_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Jianxin/Jianxin_Head_BGR.png",
+      "maskFilePath": "characters/Jianxin/Jianxin_Head_mask.png",
+      "originFilePath": "characters/Jianxin/Jianxin_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jianxin-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jianxin/Jianxin-E_white.png",
+      "maskFilePath": "characters/Jianxin/Jianxin-E_mask.png",
+      "originFilePath": "characters/Jianxin/Jianxin-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jianxin-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Jianxin/Jianxin-R_white.png",
+      "maskFilePath": "characters/Jianxin/Jianxin-R_mask.png",
+      "originFilePath": "characters/Jianxin/Jianxin-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

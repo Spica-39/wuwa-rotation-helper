@@ -25,7 +25,7 @@
     <div class="grid-auto">
       <div v-if="characters === null" class="empty-hint">加载中...</div>
       <div v-else-if="characters.length === 0" class="empty-hint">
-        暂无角色档案（templates/characters/*/character.json）
+        暂无角色档案（templates/meta/characters/*.json）
       </div>
       <n-card v-else v-for="c in characters" :key="c.id" size="small">
         <div class="char-row">
@@ -283,7 +283,7 @@ const characters = ref(null); // null=加载中, []=空
 const heroSub = computed(() => {
   if (characters.value === null) return "正在扫描角色档案…";
   if (characters.value.length === 0)
-    return "未发现角色档案（templates/characters/*/character.json）";
+    return "未发现角色档案（templates/meta/characters/*.json）";
   return `共 ${characters.value.length} 个角色 · 头像、技能图标与识别区域一览`;
 });
 const portraitFailed = reactive({}); // id → 头像加载失败

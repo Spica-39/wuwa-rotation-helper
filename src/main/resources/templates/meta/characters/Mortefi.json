@@ -1,0 +1,72 @@
+{
+  "id": "Mortefi",
+  "nameCn": "莫特斐",
+  "nameEn": "Mortefi",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Mortefi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Mortefi/Mortefi_Head_BGR.png",
+      "maskFilePath": "characters/Mortefi/Mortefi_Head_mask.png",
+      "originFilePath": "characters/Mortefi/Mortefi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mortefi-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Mortefi/Mortefi-E-1_white.png",
+      "maskFilePath": "characters/Mortefi/Mortefi-E-1_mask.png",
+      "originFilePath": "characters/Mortefi/Mortefi-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mortefi-E-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Mortefi/Mortefi-E-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Mortefi/Mortefi-E-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Mortefi/Mortefi-E-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mortefi-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Mortefi/Mortefi-R_white.png",
+      "maskFilePath": "characters/Mortefi/Mortefi-R_mask.png",
+      "originFilePath": "characters/Mortefi/Mortefi-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

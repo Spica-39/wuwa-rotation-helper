@@ -1,0 +1,104 @@
+{
+  "id": "RoverLight",
+  "nameCn": "漂泊者·衍射",
+  "nameEn": "RoverLight",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "RoverLight_Head_F",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-女",
+      "bgrFilePath": "characters/RoverLight/RoverLight_Head_F_BGR.png",
+      "maskFilePath": "characters/RoverLight/RoverLight_Head_F_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight_Head_F.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverLight_Head_F_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-女",
+      "bgrFilePath": "characters/RoverLight/RoverLight_Head_F_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverLight/RoverLight_Head_F_XHYM_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight_Head_F_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverLight_Head_M",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-男",
+      "bgrFilePath": "characters/RoverLight/RoverLight_Head_M_BGR.png",
+      "maskFilePath": "characters/RoverLight/RoverLight_Head_M_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight_Head_M.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverLight_Head_M_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-男",
+      "bgrFilePath": "characters/RoverLight/RoverLight_Head_M_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverLight/RoverLight_Head_M_XHYM_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight_Head_M_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverLight-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverLight/RoverLight-E_white.png",
+      "maskFilePath": "characters/RoverLight/RoverLight-E_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverLight-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/RoverLight/RoverLight-R_white.png",
+      "maskFilePath": "characters/RoverLight/RoverLight-R_mask.png",
+      "originFilePath": "characters/RoverLight/RoverLight-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

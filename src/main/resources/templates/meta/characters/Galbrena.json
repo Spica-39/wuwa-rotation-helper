@@ -1,0 +1,88 @@
+{
+  "id": "Galbrena",
+  "nameCn": "嘉贝莉娜",
+  "nameEn": "Galbrena",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Galbrena_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Galbrena/Galbrena_Head_BGR.png",
+      "maskFilePath": "characters/Galbrena/Galbrena_Head_mask.png",
+      "originFilePath": "characters/Galbrena/Galbrena_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Galbrena-A-ENH-IN_DEMON",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Galbrena/Galbrena-A-ENH-IN_DEMON_white.png",
+      "maskFilePath": "characters/Galbrena/Galbrena-A-ENH-IN_DEMON_mask.png",
+      "originFilePath": "characters/Galbrena/Galbrena-A-ENH-IN_DEMON.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Galbrena-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Galbrena/Galbrena-E_white.png",
+      "maskFilePath": "characters/Galbrena/Galbrena-E_mask.png",
+      "originFilePath": "characters/Galbrena/Galbrena-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Galbrena-E-ENH-TO_DEMON",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Galbrena/Galbrena-E-ENH-TO_DEMON_white.png",
+      "maskFilePath": "characters/Galbrena/Galbrena-E-ENH-TO_DEMON_mask.png",
+      "originFilePath": "characters/Galbrena/Galbrena-E-ENH-TO_DEMON.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Galbrena-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Galbrena/Galbrena-R-ENH_white.png",
+      "maskFilePath": "characters/Galbrena/Galbrena-R-ENH_mask.png",
+      "originFilePath": "characters/Galbrena/Galbrena-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

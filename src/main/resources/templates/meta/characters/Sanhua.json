@@ -1,0 +1,72 @@
+{
+  "id": "Sanhua",
+  "nameCn": "散华",
+  "nameEn": "Sanhua",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Sanhua_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Sanhua/Sanhua_Head_BGR.png",
+      "maskFilePath": "characters/Sanhua/Sanhua_Head_mask.png",
+      "originFilePath": "characters/Sanhua/Sanhua_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sanhua_Head_CYG",
+      "kind": "PORTRAIT",
+      "nameCn": "叱妖诰",
+      "bgrFilePath": "characters/Sanhua/Sanhua_Head_CYG_BGR.png",
+      "maskFilePath": "characters/Sanhua/Sanhua_Head_CYG_mask.png",
+      "originFilePath": "characters/Sanhua/Sanhua_Head_CYG.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sanhua-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Sanhua/Sanhua-E_white.png",
+      "maskFilePath": "characters/Sanhua/Sanhua-E_mask.png",
+      "originFilePath": "characters/Sanhua/Sanhua-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sanhua-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Sanhua/Sanhua-R_white.png",
+      "maskFilePath": "characters/Sanhua/Sanhua-R_mask.png",
+      "originFilePath": "characters/Sanhua/Sanhua-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

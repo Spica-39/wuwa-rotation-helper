@@ -1,0 +1,120 @@
+{
+  "id": "Jinhsi",
+  "nameCn": "今汐",
+  "nameEn": "Jinhsi",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Jinhsi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi_Head_BGR.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi_Head_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi_Head_TYZZ",
+      "kind": "PORTRAIT",
+      "nameCn": "桃夭灼灼",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi_Head_TYZZ_BGR.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi_Head_TYZZ_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi_Head_TYZZ.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi-E_white.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi-E_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi-E-ENH-4A_TO_CSLX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi-E-ENH-4A_TO_CSLX_white.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi-E-ENH-4A_TO_CSLX_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi-E-ENH-4A_TO_CSLX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi-E-ENH-IN_CSLX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi-E-ENH-IN_CSLX_white.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi-E-ENH-IN_CSLX_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi-E-ENH-IN_CSLX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi-E-IN_CSLX",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi-E-IN_CSLX_white.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi-E-IN_CSLX_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi-E-IN_CSLX.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jinhsi-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Jinhsi/Jinhsi-R-ENH_white.png",
+      "maskFilePath": "characters/Jinhsi/Jinhsi-R-ENH_mask.png",
+      "originFilePath": "characters/Jinhsi/Jinhsi-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

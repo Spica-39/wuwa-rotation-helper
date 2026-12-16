@@ -1,0 +1,72 @@
+{
+  "id": "Lingyang",
+  "nameCn": "凌阳",
+  "nameEn": "Lingyang",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Lingyang_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lingyang/Lingyang_Head_BGR.png",
+      "maskFilePath": "characters/Lingyang/Lingyang_Head_mask.png",
+      "originFilePath": "characters/Lingyang/Lingyang_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lingyang-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lingyang/Lingyang-E_white.png",
+      "maskFilePath": "characters/Lingyang/Lingyang-E_mask.png",
+      "originFilePath": "characters/Lingyang/Lingyang-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lingyang-E-IN_R",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lingyang/Lingyang-E-IN_R_white.png",
+      "maskFilePath": "characters/Lingyang/Lingyang-E-IN_R_mask.png",
+      "originFilePath": "characters/Lingyang/Lingyang-E-IN_R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lingyang-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lingyang/Lingyang-R-ENH_white.png",
+      "maskFilePath": "characters/Lingyang/Lingyang-R-ENH_mask.png",
+      "originFilePath": "characters/Lingyang/Lingyang-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

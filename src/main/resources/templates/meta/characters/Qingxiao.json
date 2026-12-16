@@ -1,0 +1,152 @@
+{
+  "id": "Qingxiao",
+  "nameCn": "清宵",
+  "nameEn": "Qingxiao",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Qingxiao_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao_Head_BGR.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao_Head_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-A-IN_AIR",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-A-IN_AIR_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-A-IN_AIR_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-A-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-E_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-E_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-E-2A_OR_3A",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-E-2A_OR_3A_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-E-2A_OR_3A_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-E-2A_OR_3A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-E-IN_AIR",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-E-IN_AIR_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-E-IN_AIR_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-E-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-HA-ENH-IN_AIR",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-IN_AIR_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-IN_AIR_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-IN_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-HA-ENH-TO_AIR",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-TO_AIR_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-TO_AIR_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-HA-ENH-TO_AIR.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-JUMP-RUSH",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-JUMP-RUSH_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-JUMP-RUSH_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-JUMP-RUSH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qingxiao-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Qingxiao/Qingxiao-R-ENH_white.png",
+      "maskFilePath": "characters/Qingxiao/Qingxiao-R-ENH_mask.png",
+      "originFilePath": "characters/Qingxiao/Qingxiao-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

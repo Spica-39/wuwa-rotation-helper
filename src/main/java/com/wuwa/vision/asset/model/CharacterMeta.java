@@ -7,7 +7,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 单个角色的完整档案（角色文件夹下的 character.json）。
+ * 单个角色的完整档案（meta/characters/ 下的角色同名 JSON）。
  *
  * <p>一个角色 = 一个文件夹 + 一份档案 JSON，档案里维护该角色全部
  * 图片资源（头像、技能图标……）的映射信息。

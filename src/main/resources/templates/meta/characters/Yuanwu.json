@@ -1,0 +1,56 @@
+{
+  "id": "Yuanwu",
+  "nameCn": "渊武",
+  "nameEn": "Yuanwu",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Yuanwu_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Yuanwu/Yuanwu_Head_BGR.png",
+      "maskFilePath": "characters/Yuanwu/Yuanwu_Head_mask.png",
+      "originFilePath": "characters/Yuanwu/Yuanwu_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yuanwu-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Yuanwu/Yuanwu-E_white.png",
+      "maskFilePath": "characters/Yuanwu/Yuanwu-E_mask.png",
+      "originFilePath": "characters/Yuanwu/Yuanwu-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Yuanwu-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Yuanwu/Yuanwu-R_white.png",
+      "maskFilePath": "characters/Yuanwu/Yuanwu-R_mask.png",
+      "originFilePath": "characters/Yuanwu/Yuanwu-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

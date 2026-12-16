@@ -1,0 +1,152 @@
+{
+  "id": "Mornye",
+  "nameCn": "莫宁",
+  "nameEn": "Mornye",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Mornye_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Mornye/Mornye_Head_BGR.png",
+      "maskFilePath": "characters/Mornye/Mornye_Head_mask.png",
+      "originFilePath": "characters/Mornye/Mornye_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye_Head_NRM",
+      "kind": "PORTRAIT",
+      "nameCn": "呢绒梦",
+      "bgrFilePath": "characters/Mornye/Mornye_Head_NRM_BGR.png",
+      "maskFilePath": "characters/Mornye/Mornye_Head_NRM_mask.png",
+      "originFilePath": "characters/Mornye/Mornye_Head_NRM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-A-IN_XZC",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Mornye/Mornye-A-IN_XZC_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-A-IN_XZC_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-A-IN_XZC.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Mornye/Mornye-E_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-E_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-E-IN_XZC",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Mornye/Mornye-E-IN_XZC_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-E-IN_XZC_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-E-IN_XZC.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-HA-ENH-IN_XZC",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Mornye/Mornye-HA-ENH-IN_XZC_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-HA-ENH-IN_XZC_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-HA-ENH-IN_XZC.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-HA-ENH-TO_XZC",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Mornye/Mornye-HA-ENH-TO_XZC_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-HA-ENH-TO_XZC_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-HA-ENH-TO_XZC.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-JUMP",
+      "kind": "JUMP",
+      "nameCn": "SPACE",
+      "bgrFilePath": "characters/Mornye/Mornye-JUMP_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-JUMP_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-JUMP.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "SPACE",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Mornye-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Mornye/Mornye-R-ENH_white.png",
+      "maskFilePath": "characters/Mornye/Mornye-R-ENH_mask.png",
+      "originFilePath": "characters/Mornye/Mornye-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

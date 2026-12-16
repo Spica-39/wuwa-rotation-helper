@@ -1,0 +1,120 @@
+{
+  "id": "Youhu",
+  "nameCn": "釉瑚",
+  "nameEn": "Youhu",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Youhu_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Youhu/Youhu_Head_BGR.png",
+      "maskFilePath": "characters/Youhu/Youhu_Head_mask.png",
+      "originFilePath": "characters/Youhu/Youhu_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-A-ENH-ZX-1",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Youhu/Youhu-A-ENH-ZX-1_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-A-ENH-ZX-1_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-A-ENH-ZX-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-A-ENH-ZX-2",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Youhu/Youhu-A-ENH-ZX-2_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-A-ENH-ZX-2_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-A-ENH-ZX-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-A-ENH-ZX-3",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Youhu/Youhu-A-ENH-ZX-3_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-A-ENH-ZX-3_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-A-ENH-ZX-3.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-A-ENH-ZX-4",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Youhu/Youhu-A-ENH-ZX-4_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-A-ENH-ZX-4_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-A-ENH-ZX-4.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Youhu/Youhu-E_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-E_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Youhu-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Youhu/Youhu-R-ENH_white.png",
+      "maskFilePath": "characters/Youhu/Youhu-R-ENH_mask.png",
+      "originFilePath": "characters/Youhu/Youhu-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

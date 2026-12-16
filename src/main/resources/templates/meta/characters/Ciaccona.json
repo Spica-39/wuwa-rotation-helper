@@ -1,0 +1,72 @@
+{
+  "id": "Ciaccona",
+  "nameCn": "夏空",
+  "nameEn": "Ciaccona",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Ciaccona_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Ciaccona/Ciaccona_Head_BGR.png",
+      "maskFilePath": "characters/Ciaccona/Ciaccona_Head_mask.png",
+      "originFilePath": "characters/Ciaccona/Ciaccona_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Ciaccona-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Ciaccona/Ciaccona-E_white.png",
+      "maskFilePath": "characters/Ciaccona/Ciaccona-E_mask.png",
+      "originFilePath": "characters/Ciaccona/Ciaccona-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Ciaccona-R-END",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Ciaccona/Ciaccona-R-END_white.png",
+      "maskFilePath": "characters/Ciaccona/Ciaccona-R-END_mask.png",
+      "originFilePath": "characters/Ciaccona/Ciaccona-R-END.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Ciaccona-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Ciaccona/Ciaccona-R-ENH_white.png",
+      "maskFilePath": "characters/Ciaccona/Ciaccona-R-ENH_mask.png",
+      "originFilePath": "characters/Ciaccona/Ciaccona-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

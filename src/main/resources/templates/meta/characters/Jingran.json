@@ -1,0 +1,152 @@
+{
+  "id": "Jingran",
+  "nameCn": "景燃",
+  "nameEn": "Jingran",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Jingran_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Jingran/Jingran_Head_BGR.png",
+      "maskFilePath": "characters/Jingran/Jingran_Head_mask.png",
+      "originFilePath": "characters/Jingran/Jingran_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-A-IN_YANG_E",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Jingran/Jingran-A-IN_YANG_E_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-A-IN_YANG_E_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-A-IN_YANG_E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-A-IN_YIN",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Jingran/Jingran-A-IN_YIN_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-A-IN_YIN_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-A-IN_YIN.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-A-IN_YIN_E",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Jingran/Jingran-A-IN_YIN_E_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-A-IN_YIN_E_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-A-IN_YIN_E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-E-IN_YANG",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jingran/Jingran-E-IN_YANG_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-E-IN_YANG_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-E-IN_YANG.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-E-IN_YIN",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Jingran/Jingran-E-IN_YIN_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-E-IN_YIN_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-E-IN_YIN.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-HA-ENH-IN_YANG_THREE_FISH",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YANG_THREE_FISH_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YANG_THREE_FISH_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YANG_THREE_FISH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-HA-ENH-IN_YIN_THREE_FISH",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YIN_THREE_FISH_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YIN_THREE_FISH_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-HA-ENH-IN_YIN_THREE_FISH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Jingran-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Jingran/Jingran-R-ENH_white.png",
+      "maskFilePath": "characters/Jingran/Jingran-R-ENH_mask.png",
+      "originFilePath": "characters/Jingran/Jingran-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

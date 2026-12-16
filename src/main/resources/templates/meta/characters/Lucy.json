@@ -1,0 +1,136 @@
+{
+  "id": "Lucy",
+  "nameCn": "露西",
+  "nameEn": "Lucy",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Lucy_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lucy/Lucy_Head_BGR.png",
+      "maskFilePath": "characters/Lucy/Lucy_Head_mask.png",
+      "originFilePath": "characters/Lucy/Lucy_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-A-ENH-IN_SFYS",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Lucy/Lucy-A-ENH-IN_SFYS_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-A-ENH-IN_SFYS_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-A-ENH-IN_SFYS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-A-IN_R",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Lucy/Lucy-A-IN_R_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-A-IN_R_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-A-IN_R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lucy/Lucy-E-1_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-E-1_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-E-2-ENH",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lucy/Lucy-E-2-ENH_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-E-2-ENH_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-E-2-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lucy/Lucy-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-HA-ENH-IN_SFYS",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Lucy/Lucy-HA-ENH-IN_SFYS_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-HA-ENH-IN_SFYS_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-HA-ENH-IN_SFYS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucy-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lucy/Lucy-R-ENH_white.png",
+      "maskFilePath": "characters/Lucy/Lucy-R-ENH_mask.png",
+      "originFilePath": "characters/Lucy/Lucy-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

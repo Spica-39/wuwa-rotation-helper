@@ -60,7 +60,7 @@ public class CharacterDetailVO {
     private List<AssetVO> assets;
 
     /**
-     * 头像档案（默认皮肤 + 全部时装），顺序与 character.json 一致、首个为默认皮肤。
+     * 头像档案（默认皮肤 + 全部时装），顺序与角色档案 JSON 一致、首个为默认皮肤。
      *
      * <p>用于轴编辑器「切换头像」：每条都能直接取到处理图 / 原图 / 蒙版 URL。
      */

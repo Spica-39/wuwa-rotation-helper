@@ -1,0 +1,120 @@
+{
+  "id": "Chisa",
+  "nameCn": "千咲",
+  "nameEn": "Chisa",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "Chisa_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Chisa/Chisa_Head_BGR.png",
+      "maskFilePath": "characters/Chisa/Chisa_Head_mask.png",
+      "originFilePath": "characters/Chisa/Chisa_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa_Head_MTB",
+      "kind": "PORTRAIT",
+      "nameCn": "蜜桃冰",
+      "bgrFilePath": "characters/Chisa/Chisa_Head_MTB_BGR.png",
+      "maskFilePath": "characters/Chisa/Chisa_Head_MTB_mask.png",
+      "originFilePath": "characters/Chisa/Chisa_Head_MTB.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa-A-4A_6A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Chisa/Chisa-A-4A_6A_white.png",
+      "maskFilePath": "characters/Chisa/Chisa-A-4A_6A_mask.png",
+      "originFilePath": "characters/Chisa/Chisa-A-4A_6A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa-A-E_OR_3A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Chisa/Chisa-A-E_OR_3A_white.png",
+      "maskFilePath": "characters/Chisa/Chisa-A-E_OR_3A_mask.png",
+      "originFilePath": "characters/Chisa/Chisa-A-E_OR_3A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Chisa/Chisa-E_white.png",
+      "maskFilePath": "characters/Chisa/Chisa-E_mask.png",
+      "originFilePath": "characters/Chisa/Chisa-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa-E-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Chisa/Chisa-E-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Chisa/Chisa-E-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Chisa/Chisa-E-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chisa-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Chisa/Chisa-R-ENH_white.png",
+      "maskFilePath": "characters/Chisa/Chisa-R-ENH_mask.png",
+      "originFilePath": "characters/Chisa/Chisa-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

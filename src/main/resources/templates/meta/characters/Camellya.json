@@ -1,0 +1,88 @@
+{
+  "id": "Camellya",
+  "nameCn": "椿",
+  "nameEn": "Camellya",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "Camellya_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Camellya/Camellya_Head_BGR.png",
+      "maskFilePath": "characters/Camellya/Camellya_Head_mask.png",
+      "originFilePath": "characters/Camellya/Camellya_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Camellya-E-ENH-YRH",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Camellya/Camellya-E-ENH-YRH_white.png",
+      "maskFilePath": "characters/Camellya/Camellya-E-ENH-YRH_mask.png",
+      "originFilePath": "characters/Camellya/Camellya-E-ENH-YRH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Camellya-E-OUT_SZ",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Camellya/Camellya-E-OUT_SZ_white.png",
+      "maskFilePath": "characters/Camellya/Camellya-E-OUT_SZ_mask.png",
+      "originFilePath": "characters/Camellya/Camellya-E-OUT_SZ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Camellya-E-TO_SZ",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Camellya/Camellya-E-TO_SZ_white.png",
+      "maskFilePath": "characters/Camellya/Camellya-E-TO_SZ_mask.png",
+      "originFilePath": "characters/Camellya/Camellya-E-TO_SZ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Camellya-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Camellya/Camellya-R_white.png",
+      "maskFilePath": "characters/Camellya/Camellya-R_mask.png",
+      "originFilePath": "characters/Camellya/Camellya-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

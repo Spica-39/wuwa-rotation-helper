@@ -1,0 +1,136 @@
+{
+  "id": "RoverWind",
+  "nameCn": "漂泊者·气动",
+  "nameEn": "RoverWind",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "RoverWind_Head_F",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-女",
+      "bgrFilePath": "characters/RoverWind/RoverWind_Head_F_BGR.png",
+      "maskFilePath": "characters/RoverWind/RoverWind_Head_F_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind_Head_F.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind_Head_F_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-女",
+      "bgrFilePath": "characters/RoverWind/RoverWind_Head_F_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverWind/RoverWind_Head_F_XHYM_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind_Head_F_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind_Head_M",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-男",
+      "bgrFilePath": "characters/RoverWind/RoverWind_Head_M_BGR.png",
+      "maskFilePath": "characters/RoverWind/RoverWind_Head_M_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind_Head_M.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind_Head_M_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-男",
+      "bgrFilePath": "characters/RoverWind/RoverWind_Head_M_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverWind/RoverWind_Head_M_XHYM_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind_Head_M_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverWind/RoverWind-E-1_white.png",
+      "maskFilePath": "characters/RoverWind/RoverWind-E-1_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind-E-2",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverWind/RoverWind-E-2_white.png",
+      "maskFilePath": "characters/RoverWind/RoverWind-E-2_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind-E-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverWind/RoverWind-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/RoverWind/RoverWind-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverWind-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/RoverWind/RoverWind-R_white.png",
+      "maskFilePath": "characters/RoverWind/RoverWind-R_mask.png",
+      "originFilePath": "characters/RoverWind/RoverWind-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

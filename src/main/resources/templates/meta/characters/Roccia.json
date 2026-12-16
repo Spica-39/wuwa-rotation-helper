@@ -1,0 +1,56 @@
+{
+  "id": "Roccia",
+  "nameCn": "洛可可",
+  "nameEn": "Roccia",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "Roccia_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Roccia/Roccia_Head_BGR.png",
+      "maskFilePath": "characters/Roccia/Roccia_Head_mask.png",
+      "originFilePath": "characters/Roccia/Roccia_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Roccia-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Roccia/Roccia-E_white.png",
+      "maskFilePath": "characters/Roccia/Roccia-E_mask.png",
+      "originFilePath": "characters/Roccia/Roccia-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Roccia-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Roccia/Roccia-R-ENH_white.png",
+      "maskFilePath": "characters/Roccia/Roccia-R-ENH_mask.png",
+      "originFilePath": "characters/Roccia/Roccia-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

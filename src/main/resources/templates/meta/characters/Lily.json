@@ -1,0 +1,120 @@
+{
+  "id": "Lily",
+  "nameCn": "莉莉",
+  "nameEn": "Lily",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Lily_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lily/Lily_Head_BGR.png",
+      "maskFilePath": "characters/Lily/Lily_Head_mask.png",
+      "originFilePath": "characters/Lily/Lily_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-E-TO_PURPLE",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lily/Lily-E-TO_PURPLE_white.png",
+      "maskFilePath": "characters/Lily/Lily-E-TO_PURPLE_mask.png",
+      "originFilePath": "characters/Lily/Lily-E-TO_PURPLE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-E-TO_YELLOW",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lily/Lily-E-TO_YELLOW_white.png",
+      "maskFilePath": "characters/Lily/Lily-E-TO_YELLOW_mask.png",
+      "originFilePath": "characters/Lily/Lily-E-TO_YELLOW.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-HA-ENH-FULL_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Lily/Lily-HA-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Lily/Lily-HA-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Lily/Lily-HA-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-HA-FULL_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Lily/Lily-HA-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Lily/Lily-HA-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Lily/Lily-HA-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lily/Lily-R-ENH_white.png",
+      "maskFilePath": "characters/Lily/Lily-R-ENH_mask.png",
+      "originFilePath": "characters/Lily/Lily-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lily-R-ENH-END",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lily/Lily-R-ENH-END_white.png",
+      "maskFilePath": "characters/Lily/Lily-R-ENH-END_mask.png",
+      "originFilePath": "characters/Lily/Lily-R-ENH-END.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

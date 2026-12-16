@@ -1,0 +1,184 @@
+{
+  "id": "Aemeath",
+  "nameCn": "爱弥斯",
+  "nameEn": "Aemeath",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Aemeath_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Aemeath/Aemeath_Head_BGR.png",
+      "maskFilePath": "characters/Aemeath/Aemeath_Head_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-2A_5A-H_TO_M",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-2A_5A-H_TO_M_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-2A_5A-H_TO_M_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-2A_5A-H_TO_M.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-2A_5A-M_TO_H",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-2A_5A-M_TO_H_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-2A_5A-M_TO_H_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-2A_5A-M_TO_H.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-ENH-H_TO_M",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-ENH-H_TO_M_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-ENH-H_TO_M_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-ENH-H_TO_M.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-ENH-M_TO_H",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-ENH-M_TO_H_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-ENH-M_TO_H_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-ENH-M_TO_H.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-H_TO_M",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-H_TO_M_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-H_TO_M_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-H_TO_M.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-E-M_TO_H",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Aemeath/Aemeath-E-M_TO_H_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-E-M_TO_H_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-E-M_TO_H.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-HA-ENH-H",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Aemeath/Aemeath-HA-ENH-H_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-HA-ENH-H_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-HA-ENH-H.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-HA-ENH-M",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Aemeath/Aemeath-HA-ENH-M_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-HA-ENH-M_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-HA-ENH-M.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-R-1-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Aemeath/Aemeath-R-1-ENH_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-R-1-ENH_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-R-1-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Aemeath-R-2-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Aemeath/Aemeath-R-2-ENH_white.png",
+      "maskFilePath": "characters/Aemeath/Aemeath-R-2-ENH_mask.png",
+      "originFilePath": "characters/Aemeath/Aemeath-R-2-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

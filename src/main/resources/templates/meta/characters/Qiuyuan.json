@@ -1,0 +1,104 @@
+{
+  "id": "Qiuyuan",
+  "nameCn": "仇远",
+  "nameEn": "Qiuyuan",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Qiuyuan_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan_Head_BGR.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan_Head_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qiuyuan-A-ENH-FULL_ENERGY",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan-A-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan-A-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan-A-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qiuyuan-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan-E_white.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan-E_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qiuyuan-E-CHAIN_3",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan-E-CHAIN_3_white.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan-E-CHAIN_3_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan-E-CHAIN_3.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qiuyuan-E-IN_FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan-E-IN_FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan-E-IN_FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan-E-IN_FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Qiuyuan-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Qiuyuan/Qiuyuan-R-ENH_white.png",
+      "maskFilePath": "characters/Qiuyuan/Qiuyuan-R-ENH_mask.png",
+      "originFilePath": "characters/Qiuyuan/Qiuyuan-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

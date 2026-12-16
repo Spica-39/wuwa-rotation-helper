@@ -1,0 +1,136 @@
+{
+  "id": "Zani",
+  "nameCn": "赞妮",
+  "nameEn": "Zani",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "Zani_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Zani/Zani_Head_BGR.png",
+      "maskFilePath": "characters/Zani/Zani_Head_mask.png",
+      "originFilePath": "characters/Zani/Zani_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani_Head_CSWC",
+      "kind": "PORTRAIT",
+      "nameCn": "城市午茶",
+      "bgrFilePath": "characters/Zani/Zani_Head_CSWC_BGR.png",
+      "maskFilePath": "characters/Zani/Zani_Head_CSWC_mask.png",
+      "originFilePath": "characters/Zani/Zani_Head_CSWC.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-A-IN_ZY",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Zani/Zani-A-IN_ZY_white.png",
+      "maskFilePath": "characters/Zani/Zani-A-IN_ZY_mask.png",
+      "originFilePath": "characters/Zani/Zani-A-IN_ZY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-A-IN_ZY_FINAL",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Zani/Zani-A-IN_ZY_FINAL_white.png",
+      "maskFilePath": "characters/Zani/Zani-A-IN_ZY_FINAL_mask.png",
+      "originFilePath": "characters/Zani/Zani-A-IN_ZY_FINAL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Zani/Zani-E_white.png",
+      "maskFilePath": "characters/Zani/Zani-E_mask.png",
+      "originFilePath": "characters/Zani/Zani-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Zani/Zani-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Zani/Zani-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Zani/Zani-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-R-1",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Zani/Zani-R-1_white.png",
+      "maskFilePath": "characters/Zani/Zani-R-1_mask.png",
+      "originFilePath": "characters/Zani/Zani-R-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zani-R-2",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Zani/Zani-R-2_white.png",
+      "maskFilePath": "characters/Zani/Zani-R-2_mask.png",
+      "originFilePath": "characters/Zani/Zani-R-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "Calcharo",
+  "nameCn": "卡卡罗",
+  "nameEn": "Calcharo",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Calcharo_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Calcharo/Calcharo_Head_BGR.png",
+      "maskFilePath": "characters/Calcharo/Calcharo_Head_mask.png",
+      "originFilePath": "characters/Calcharo/Calcharo_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Calcharo-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Calcharo/Calcharo-E-1_white.png",
+      "maskFilePath": "characters/Calcharo/Calcharo-E-1_mask.png",
+      "originFilePath": "characters/Calcharo/Calcharo-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Calcharo-E-2",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Calcharo/Calcharo-E-2_white.png",
+      "maskFilePath": "characters/Calcharo/Calcharo-E-2_mask.png",
+      "originFilePath": "characters/Calcharo/Calcharo-E-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Calcharo-E-3",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Calcharo/Calcharo-E-3_white.png",
+      "maskFilePath": "characters/Calcharo/Calcharo-E-3_mask.png",
+      "originFilePath": "characters/Calcharo/Calcharo-E-3.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Calcharo-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Calcharo/Calcharo-R-ENH_white.png",
+      "maskFilePath": "characters/Calcharo/Calcharo-R-ENH_mask.png",
+      "originFilePath": "characters/Calcharo/Calcharo-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

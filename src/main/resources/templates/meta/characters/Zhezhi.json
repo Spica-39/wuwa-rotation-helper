@@ -1,0 +1,72 @@
+{
+  "id": "Zhezhi",
+  "nameCn": "折枝",
+  "nameEn": "Zhezhi",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Zhezhi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Zhezhi/Zhezhi_Head_BGR.png",
+      "maskFilePath": "characters/Zhezhi/Zhezhi_Head_mask.png",
+      "originFilePath": "characters/Zhezhi/Zhezhi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zhezhi-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Zhezhi/Zhezhi-E_white.png",
+      "maskFilePath": "characters/Zhezhi/Zhezhi-E_mask.png",
+      "originFilePath": "characters/Zhezhi/Zhezhi-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zhezhi-E-ENH",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Zhezhi/Zhezhi-E-ENH_white.png",
+      "maskFilePath": "characters/Zhezhi/Zhezhi-E-ENH_mask.png",
+      "originFilePath": "characters/Zhezhi/Zhezhi-E-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Zhezhi-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Zhezhi/Zhezhi-R_white.png",
+      "maskFilePath": "characters/Zhezhi/Zhezhi-R_mask.png",
+      "originFilePath": "characters/Zhezhi/Zhezhi-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

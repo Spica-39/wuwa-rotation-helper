@@ -1,0 +1,72 @@
+{
+  "id": "Lumi",
+  "nameCn": "灯灯",
+  "nameEn": "Lumi",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Lumi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lumi/Lumi_Head_BGR.png",
+      "maskFilePath": "characters/Lumi/Lumi_Head_mask.png",
+      "originFilePath": "characters/Lumi/Lumi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lumi-E-ENH-TO_RED",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lumi/Lumi-E-ENH-TO_RED_white.png",
+      "maskFilePath": "characters/Lumi/Lumi-E-ENH-TO_RED_mask.png",
+      "originFilePath": "characters/Lumi/Lumi-E-ENH-TO_RED.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lumi-E-ENH-TO_YELLOW",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lumi/Lumi-E-ENH-TO_YELLOW_white.png",
+      "maskFilePath": "characters/Lumi/Lumi-E-ENH-TO_YELLOW_mask.png",
+      "originFilePath": "characters/Lumi/Lumi-E-ENH-TO_YELLOW.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lumi-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lumi/Lumi-R_white.png",
+      "maskFilePath": "characters/Lumi/Lumi-R_mask.png",
+      "originFilePath": "characters/Lumi/Lumi-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

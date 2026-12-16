@@ -1,4 +1,4 @@
-﻿#Requires -Version 5.1
+#Requires -Version 5.1
 <#
 .SYNOPSIS
     构建 Wuwa Rotation Helper 的 Windows 免安装分发包（zip）。
@@ -6,7 +6,8 @@
 .DESCRIPTION
     1. mvn -o clean package -Pdist  生成 target\<app.binary>.jar（默认 WuwaRotationHelper）
        （-Pdist 让 templates/ 不进 jar，改由包内 templates\ 目录提供）
-       注意：templates/ 由本地维护、不提交到仓库；前端产物 src\main\resources\static\index.html
+       注意：templates/ 下的图片素材由本地维护、不提交到仓库（meta/ 档案 JSON 已入库）；
+       前端产物 src\main\resources\static\index.html
        也需本地已生成（打包脚本会跳过前端构建，但会先检查该文件是否存在）。
     2. 组装 dist\<app.binary>-<版本>-win64\ ：
          <app.binary>.jar / jre\ / templates\ / config\ / rotations\ /
@@ -66,11 +67,11 @@ Write-Host "版本: $Version   包名: $pkgName   jar: $binary.jar"
 
 $jar = Join-Path $root "target\$binary.jar"
 
-# templates/ 是本地维护的素材与初始配置（.gitignore 已忽略），不进仓库；
+# templates/ 下的图片素材是本地维护的（.gitignore 已忽略，meta/ 档案 JSON 在仓库中）；
 # 打包前先确认目录存在，避免新 clone 静默打出缺素材的包。
 $templatesSrc = Join-Path $root 'src\main\resources\templates'
 if (-not (Test-Path -LiteralPath $templatesSrc)) {
-    throw "缺少本地模板目录: $templatesSrc（该目录不提交到仓库，请先补齐本地备份/发布包中的 templates 后再打包）"
+    throw "缺少本地模板目录: $templatesSrc（图片素材不提交到仓库，请先补齐本地备份/发布包中的 templates 后再打包）"
 }
 
 # ---------------------------------------------------------------- 构建

@@ -1,0 +1,168 @@
+{
+  "id": "Sigrika",
+  "nameCn": "西格莉卡",
+  "nameEn": "Sigrika",
+  "element": "WIND",
+  "assets": [
+    {
+      "id": "Sigrika_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Sigrika/Sigrika_Head_BGR.png",
+      "maskFilePath": "characters/Sigrika/Sigrika_Head_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-A-ENH-4A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Sigrika/Sigrika-A-ENH-4A_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-A-ENH-4A_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-A-ENH-4A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Sigrika/Sigrika-E_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-E_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-E-ENH-4A",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Sigrika/Sigrika-E-ENH-4A_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-E-ENH-4A_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-E-ENH-4A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-E-ENH-4A-2",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Sigrika/Sigrika-E-ENH-4A-2_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-E-ENH-4A-2_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-E-ENH-4A-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-E-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Sigrika/Sigrika-E-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-E-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-E-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-HA-ENH-ONE_YELLOW_AND_ONE_BLUE_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Sigrika/Sigrika-HA-ENH-ONE_YELLOW_AND_ONE_BLUE_ENERGY_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-HA-ENH-ONE_YELLOW_AND_ONE_BLUE_ENERGY_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-HA-ENH-ONE_YELLOW_AND_ONE_BLUE_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-HA-ENH-TWO_BLUE_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_BLUE_ENERGY_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_BLUE_ENERGY_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_BLUE_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-HA-ENH-TWO_YELLOW_ENERGY",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_YELLOW_ENERGY_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_YELLOW_ENERGY_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-HA-ENH-TWO_YELLOW_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Sigrika-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Sigrika/Sigrika-R-ENH_white.png",
+      "maskFilePath": "characters/Sigrika/Sigrika-R-ENH_mask.png",
+      "originFilePath": "characters/Sigrika/Sigrika-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -34,8 +34,11 @@ build/
 /debug-output/
 /logs/
 /rotations/
-# 本地维护的识别素材与轴，打包时从 templates/ 组装进发布包
-/src/main/resources/templates/
+# 本地维护的识别素材与轴，打包时从 templates/ 组装进发布包；
+# 仅将档案 JSON（meta/）与素材声明（NOTICE.txt）纳入仓库，图片素材不进仓库
+/src/main/resources/templates/*
+!/src/main/resources/templates/meta/
+!/src/main/resources/templates/NOTICE.txt
 /src/main/resources/rotations/
 
 ### 运行期生成的外部覆盖配置（设置 API 落盘，机器本地） ###

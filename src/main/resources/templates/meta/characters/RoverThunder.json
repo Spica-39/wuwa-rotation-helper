@@ -1,0 +1,136 @@
+{
+  "id": "RoverThunder",
+  "nameCn": "漂泊者·导电",
+  "nameEn": "RoverThunder",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "RoverThunder_Head_F",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-女",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder_Head_F_BGR.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder_Head_F_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder_Head_F.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder_Head_F_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-女",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder_Head_F_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder_Head_F_XHYM_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder_Head_F_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder_Head_M",
+      "kind": "PORTRAIT",
+      "nameCn": "远方旅人-男",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder_Head_M_BGR.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder_Head_M_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder_Head_M.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder_Head_M_XHYM",
+      "kind": "PORTRAIT",
+      "nameCn": "星火永明-男",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder_Head_M_XHYM_BGR.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder_Head_M_XHYM_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder_Head_M_XHYM.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder-E_white.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder-E_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder-E-ENH-IN_LJ",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder-E-ENH-IN_LJ_white.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder-E-ENH-IN_LJ_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder-E-ENH-IN_LJ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "RoverThunder-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/RoverThunder/RoverThunder-R_white.png",
+      "maskFilePath": "characters/RoverThunder/RoverThunder-R_mask.png",
+      "originFilePath": "characters/RoverThunder/RoverThunder-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

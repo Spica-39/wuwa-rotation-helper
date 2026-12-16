@@ -1,0 +1,168 @@
+{
+  "id": "Augusta",
+  "nameCn": "奥古斯塔",
+  "nameEn": "Augusta",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Augusta_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Augusta/Augusta_Head_BGR.png",
+      "maskFilePath": "characters/Augusta/Augusta_Head_mask.png",
+      "originFilePath": "characters/Augusta/Augusta_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-A-IN_R",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Augusta/Augusta-A-IN_R_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-A-IN_R_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-A-IN_R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-E-1",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Augusta/Augusta-E-1_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-E-1_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-E-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-E-2-ENH",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Augusta/Augusta-E-2-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-E-2-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-E-2-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-E-3-ENH",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Augusta/Augusta-E-3-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-E-3-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-E-3-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-E-ENH-SL",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Augusta/Augusta-E-ENH-SL_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-E-ENH-SL_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-E-ENH-SL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-HA-ENH",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Augusta/Augusta-HA-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-HA-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-HA-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-R-1-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Augusta/Augusta-R-1-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-R-1-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-R-1-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-R-2-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Augusta/Augusta-R-2-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-R-2-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-R-2-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Augusta-R-3-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Augusta/Augusta-R-3-ENH_white.png",
+      "maskFilePath": "characters/Augusta/Augusta-R-3-ENH_mask.png",
+      "originFilePath": "characters/Augusta/Augusta-R-3-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

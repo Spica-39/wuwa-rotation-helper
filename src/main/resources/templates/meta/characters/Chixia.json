@@ -1,0 +1,56 @@
+{
+  "id": "Chixia",
+  "nameCn": "炽霞",
+  "nameEn": "Chixia",
+  "element": "FIRE",
+  "assets": [
+    {
+      "id": "Chixia_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Chixia/Chixia_Head_BGR.png",
+      "maskFilePath": "characters/Chixia/Chixia_Head_mask.png",
+      "originFilePath": "characters/Chixia/Chixia_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chixia-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Chixia/Chixia-E_white.png",
+      "maskFilePath": "characters/Chixia/Chixia-E_mask.png",
+      "originFilePath": "characters/Chixia/Chixia-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Chixia-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Chixia/Chixia-R_white.png",
+      "maskFilePath": "characters/Chixia/Chixia-R_mask.png",
+      "originFilePath": "characters/Chixia/Chixia-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "id": "Suisui",
+  "nameCn": "穗穗",
+  "nameEn": "Suisui",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Suisui_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Suisui/Suisui_Head_BGR.png",
+      "maskFilePath": "characters/Suisui/Suisui_Head_mask.png",
+      "originFilePath": "characters/Suisui/Suisui_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-A",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Suisui/Suisui-A_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-A_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-A-IN",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Suisui/Suisui-A-IN_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-A-IN_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-A-IN.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-DODGE",
+      "kind": "DODGE",
+      "nameCn": "S",
+      "bgrFilePath": "characters/Suisui/Suisui-DODGE_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-DODGE_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-DODGE.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "S",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suisui/Suisui-E_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-E_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-E-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suisui/Suisui-E-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-E-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-E-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suisui-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Suisui/Suisui-R-ENH_white.png",
+      "maskFilePath": "characters/Suisui/Suisui-R-ENH_mask.png",
+      "originFilePath": "characters/Suisui/Suisui-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

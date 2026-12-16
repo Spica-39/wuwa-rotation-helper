@@ -1,0 +1,88 @@
+{
+  "id": "Cantarella",
+  "nameCn": "坎特蕾拉",
+  "nameEn": "Cantarella",
+  "element": "DARK",
+  "assets": [
+    {
+      "id": "Cantarella_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Cantarella/Cantarella_Head_BGR.png",
+      "maskFilePath": "characters/Cantarella/Cantarella_Head_mask.png",
+      "originFilePath": "characters/Cantarella/Cantarella_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cantarella-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cantarella/Cantarella-E_white.png",
+      "maskFilePath": "characters/Cantarella/Cantarella-E_mask.png",
+      "originFilePath": "characters/Cantarella/Cantarella-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cantarella-E-EHN-3_ZL",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cantarella/Cantarella-E-EHN-3_ZL_white.png",
+      "maskFilePath": "characters/Cantarella/Cantarella-E-EHN-3_ZL_mask.png",
+      "originFilePath": "characters/Cantarella/Cantarella-E-EHN-3_ZL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cantarella-E-IN_SJ",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Cantarella/Cantarella-E-IN_SJ_white.png",
+      "maskFilePath": "characters/Cantarella/Cantarella-E-IN_SJ_mask.png",
+      "originFilePath": "characters/Cantarella/Cantarella-E-IN_SJ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Cantarella-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Cantarella/Cantarella-R-ENH_white.png",
+      "maskFilePath": "characters/Cantarella/Cantarella-R-ENH_mask.png",
+      "originFilePath": "characters/Cantarella/Cantarella-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "id": "Rebecca",
+  "nameCn": "丽贝卡",
+  "nameEn": "Rebecca",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Rebecca_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Rebecca/Rebecca_Head_BGR.png",
+      "maskFilePath": "characters/Rebecca/Rebecca_Head_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-A-IN_SQ",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Rebecca/Rebecca-A-IN_SQ_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-A-IN_SQ_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-A-IN_SQ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-A-IN_XD",
+      "kind": "ATTACK",
+      "nameCn": "A",
+      "bgrFilePath": "characters/Rebecca/Rebecca-A-IN_XD_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-A-IN_XD_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-A-IN_XD.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "A",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-DODGE-IN_SQ",
+      "kind": "DODGE",
+      "nameCn": "S",
+      "bgrFilePath": "characters/Rebecca/Rebecca-DODGE-IN_SQ_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-DODGE-IN_SQ_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-DODGE-IN_SQ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "S",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-DODGE-IN_XD",
+      "kind": "DODGE",
+      "nameCn": "S",
+      "bgrFilePath": "characters/Rebecca/Rebecca-DODGE-IN_XD_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-DODGE-IN_XD_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-DODGE-IN_XD.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "S",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-E-ENH-TO_SQ",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_SQ_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_SQ_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_SQ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-E-ENH-TO_XD",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_XD_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_XD_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-E-ENH-TO_XD.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-HA-ENH-FULL_ENERGY_IN_SQ",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_SQ_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_SQ_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_SQ.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-HA-ENH-FULL_ENERGY_IN_XD",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_XD_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_XD_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-HA-ENH-FULL_ENERGY_IN_XD.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-R-A-1",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Rebecca/Rebecca-R-A-1_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-R-A-1_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-R-A-1.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-R-A-2",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Rebecca/Rebecca-R-A-2_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-R-A-2_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-R-A-2.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-R-A-3",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Rebecca/Rebecca-R-A-3_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-R-A-3_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-R-A-3.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Rebecca-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Rebecca/Rebecca-R-ENH_white.png",
+      "maskFilePath": "characters/Rebecca/Rebecca-R-ENH_mask.png",
+      "originFilePath": "characters/Rebecca/Rebecca-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

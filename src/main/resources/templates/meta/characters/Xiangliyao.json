@@ -1,0 +1,88 @@
+{
+  "id": "Xiangliyao",
+  "nameCn": "相里要",
+  "nameEn": "Xiangliyao",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Xiangliyao_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Xiangliyao/Xiangliyao_Head_BGR.png",
+      "maskFilePath": "characters/Xiangliyao/Xiangliyao_Head_mask.png",
+      "originFilePath": "characters/Xiangliyao/Xiangliyao_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Xiangliyao-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Xiangliyao/Xiangliyao-E_white.png",
+      "maskFilePath": "characters/Xiangliyao/Xiangliyao-E_mask.png",
+      "originFilePath": "characters/Xiangliyao/Xiangliyao-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Xiangliyao-E-ENH-FULL_ENERGY",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-FULL_ENERGY_white.png",
+      "maskFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-FULL_ENERGY_mask.png",
+      "originFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-FULL_ENERGY.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Xiangliyao-E-ENH-IN_R",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-IN_R_white.png",
+      "maskFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-IN_R_mask.png",
+      "originFilePath": "characters/Xiangliyao/Xiangliyao-E-ENH-IN_R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Xiangliyao-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Xiangliyao/Xiangliyao-R_white.png",
+      "maskFilePath": "characters/Xiangliyao/Xiangliyao-R_mask.png",
+      "originFilePath": "characters/Xiangliyao/Xiangliyao-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

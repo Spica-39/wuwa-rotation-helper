@@ -29,20 +29,20 @@ import java.util.stream.Collectors;
  * <p>资源布局约定（资源根目录 = templates/）：
  * <pre>
  *   templates/
- *     characters/
- *       jinxi/
- *         Jinxi.json             ← 角色档案（图片映射信息都在这里，文件名 = 角色 enName，任意 *.json 都会加载）
- *         jinxi_head.png        ← 原文件（originFilePath）
- *         jinxi_head_BGR.png    ← 头像处理图（bgrFilePath）
- *         jinxi_head_mask.png   ← 蒙版（maskFilePath）
- *         skillIcon/
- *           jinxi_e_ready_white.png
- *           ...
- *     monster/
- *       monster.json            ← 声骸档案（顶层数组，每项一张声骸图）
- *       MstSkil_xxx.png         ← 原文件
- *       MstSkil_xxx_white.png   ← 处理图（bgrFilePath）
- *       MstSkil_xxx_mask.png    ← 蒙版（maskFilePath）
+ *     meta/                      ← 档案 JSON（提交到仓库，本地维护）
+ *       characters/
+ *         Jinxi.json             ← 角色档案（文件名 = 角色 enName，任意 *.json 都会加载）
+ *       echoes.json              ← 声骸档案（顶层数组，每项一张声骸图）
+ *     characters/                ← 角色图片素材（不进仓库）
+ *       Jinxi/
+ *         Jinxi_Head.png         ← 原文件（originFilePath）
+ *         Jinxi_Head_BGR.png     ← 头像处理图（bgrFilePath）
+ *         Jinxi_Head_mask.png    ← 蒙版（maskFilePath）
+ *         ...
+ *     echoes/                    ← 声骸图片素材（不进仓库）
+ *       AiShengZhi.png           ← 原文件
+ *       AiShengZhi_white.png     ← 处理图（bgrFilePath）
+ *       AiShengZhi_mask.png      ← 蒙版（maskFilePath）
  * </pre>
  *
  * <p>档案中的 {@code bgrFilePath} / {@code maskFilePath} / {@code originFilePath} 均为相对资源根目录的路径，
@@ -64,9 +64,9 @@ public class AssetResourceService {
     public static final String TEMPLATES_DIR = "templates";
 
     /**
-     * 角色档案子目录
+     * 角色档案子目录（相对资源根目录 templates/）
      */
-    private static final String CHARACTERS_DIR = "characters";
+    private static final String CHARACTER_META_DIR = "meta/characters";
 
     /**
      * 角色档案文件后缀：每个角色目录下的任意 *.json（如 Character.json / Taoqi.json）
@@ -76,7 +76,7 @@ public class AssetResourceService {
     /**
      * 声骸档案路径（相对资源根目录 templates/，顶层数组格式）
      */
-    private static final String ECHO_META_PATH = "echoes/echoes.json";
+    private static final String ECHO_META_PATH = "meta/echoes.json";
 
     /**
      * 宽松解析：忽略未知字段，便于档案格式向前演进
@@ -95,7 +95,7 @@ public class AssetResourceService {
     private final Map<String, ImageAssetMeta> assetsById = new LinkedHashMap<>();
 
     /**
-     * 声骸档案（monster/monster.json，保持文件内顺序）
+     * 声骸档案（meta/echoes.json，保持文件内顺序）
      */
     private final List<ImageAssetMeta> echoes = new ArrayList<>();
 
@@ -150,7 +150,7 @@ public class AssetResourceService {
     }
 
     /**
-     * 列出全部声骸档案（monster/monster.json，保持文件内顺序）
+     * 列出全部声骸档案（meta/echoes.json，保持文件内顺序）
      */
     public List<ImageAssetMeta> listEchoes() {
         return new ArrayList<>(echoes);
@@ -259,7 +259,7 @@ public class AssetResourceService {
     }
 
     /**
-     * 加载声骸档案 {@code monster/monster.json}（顶层数组格式）。
+     * 加载声骸档案 {@code meta/echoes.json}（顶层数组格式）。
      *
      * <p>与角色档案一样外部目录优先：classpath 与 {user.dir}/templates/ 两份都读，
      * 同 id 外部覆盖 classpath，保持文件内顺序。</p>
@@ -305,12 +305,12 @@ public class AssetResourceService {
     // ── 扫描 ────────────────────────────────────────
 
     /**
-     * 扫描 classpath 上的 templates/characters/&lt;id&gt;/*.json
+     * 扫描 classpath 上的 templates/meta/characters/*.json
      */
     private void scanClasspath() {
         try {
             Resource[] resources = new PathMatchingResourcePatternResolver()
-                    .getResources("classpath*:" + TEMPLATES_DIR + "/" + CHARACTERS_DIR + "/*/*" + META_FILE_SUFFIX);
+                    .getResources("classpath*:" + TEMPLATES_DIR + "/" + CHARACTER_META_DIR + "/*" + META_FILE_SUFFIX);
             for (Resource resource : resources) {
                 try (InputStream is = resource.getInputStream()) {
                     register(is, "classpath:" + resource.getFilename());
@@ -324,24 +324,20 @@ public class AssetResourceService {
     }
 
     /**
-     * 扫描外部目录 {user.dir}/templates/characters/&lt;id&gt;/*.json
+     * 扫描外部目录 {user.dir}/templates/meta/characters/*.json
      */
     private void scanExternal() {
-        Path charactersRoot = Paths.get(System.getProperty("user.dir"), TEMPLATES_DIR, CHARACTERS_DIR);
-        if (!Files.isDirectory(charactersRoot)) {
+        Path metaRoot = Paths.get(System.getProperty("user.dir"), TEMPLATES_DIR, CHARACTER_META_DIR);
+        if (!Files.isDirectory(metaRoot)) {
             return;
         }
-        try (java.util.stream.Stream<Path> dirs = Files.list(charactersRoot)) {
-            for (Path dir : dirs.filter(Files::isDirectory).collect(Collectors.toList())) {
-                try (java.util.stream.Stream<Path> files = Files.list(dir)) {
-                    files.filter(Files::isRegularFile)
-                            .filter(this::isMetaFile)
-                            .sorted()
-                            .forEach(this::loadExternalMeta);
-                }
-            }
+        try (java.util.stream.Stream<Path> files = Files.list(metaRoot)) {
+            files.filter(Files::isRegularFile)
+                    .filter(this::isMetaFile)
+                    .sorted()
+                    .forEach(this::loadExternalMeta);
         } catch (IOException e) {
-            log.warn("扫描外部角色目录失败: {}", charactersRoot, e);
+            log.warn("扫描外部角色档案目录失败: {}", metaRoot, e);
         }
     }
 

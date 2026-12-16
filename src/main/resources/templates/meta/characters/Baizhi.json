@@ -1,0 +1,56 @@
+{
+  "id": "Baizhi",
+  "nameCn": "白芷",
+  "nameEn": "Baizhi",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Baizhi_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Baizhi/Baizhi_Head_BGR.png",
+      "maskFilePath": "characters/Baizhi/Baizhi_Head_mask.png",
+      "originFilePath": "characters/Baizhi/Baizhi_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Baizhi-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Baizhi/Baizhi-E_white.png",
+      "maskFilePath": "characters/Baizhi/Baizhi-E_mask.png",
+      "originFilePath": "characters/Baizhi/Baizhi-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Baizhi-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Baizhi/Baizhi-R-ENH_white.png",
+      "maskFilePath": "characters/Baizhi/Baizhi-R-ENH_mask.png",
+      "originFilePath": "characters/Baizhi/Baizhi-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

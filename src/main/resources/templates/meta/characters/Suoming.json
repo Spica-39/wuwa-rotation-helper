@@ -1,0 +1,104 @@
+{
+  "id": "Suoming",
+  "nameCn": "锁暝",
+  "nameEn": "Suoming",
+  "element": "THUNDER",
+  "assets": [
+    {
+      "id": "Suoming_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Suoming/Suoming_Head_BGR.png",
+      "maskFilePath": "characters/Suoming/Suoming_Head_mask.png",
+      "originFilePath": "characters/Suoming/Suoming_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suoming-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suoming/Suoming-E_white.png",
+      "maskFilePath": "characters/Suoming/Suoming-E_mask.png",
+      "originFilePath": "characters/Suoming/Suoming-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suoming-E-ENH-IN_NS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suoming/Suoming-E-ENH-IN_NS_white.png",
+      "maskFilePath": "characters/Suoming/Suoming-E-ENH-IN_NS_mask.png",
+      "originFilePath": "characters/Suoming/Suoming-E-ENH-IN_NS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suoming-E-ENH-TO_NS",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suoming/Suoming-E-ENH-TO_NS_white.png",
+      "maskFilePath": "characters/Suoming/Suoming-E-ENH-TO_NS_mask.png",
+      "originFilePath": "characters/Suoming/Suoming-E-ENH-TO_NS.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suoming-E-FINAL",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Suoming/Suoming-E-FINAL_white.png",
+      "maskFilePath": "characters/Suoming/Suoming-E-FINAL_mask.png",
+      "originFilePath": "characters/Suoming/Suoming-E-FINAL.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Suoming-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Suoming/Suoming-R-ENH_white.png",
+      "maskFilePath": "characters/Suoming/Suoming-R-ENH_mask.png",
+      "originFilePath": "characters/Suoming/Suoming-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

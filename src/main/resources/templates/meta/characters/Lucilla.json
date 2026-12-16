@@ -1,0 +1,88 @@
+{
+  "id": "Lucilla",
+  "nameCn": "洛瑟菈",
+  "nameEn": "Lucilla",
+  "element": "ICE",
+  "assets": [
+    {
+      "id": "Lucilla_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/Lucilla/Lucilla_Head_BGR.png",
+      "maskFilePath": "characters/Lucilla/Lucilla_Head_mask.png",
+      "originFilePath": "characters/Lucilla/Lucilla_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucilla-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/Lucilla/Lucilla-E_white.png",
+      "maskFilePath": "characters/Lucilla/Lucilla-E_mask.png",
+      "originFilePath": "characters/Lucilla/Lucilla-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucilla-HA-3A_IN_R",
+      "kind": "HEAVY_ATTACK",
+      "nameCn": "Z",
+      "bgrFilePath": "characters/Lucilla/Lucilla-HA-3A_IN_R_white.png",
+      "maskFilePath": "characters/Lucilla/Lucilla-HA-3A_IN_R_mask.png",
+      "originFilePath": "characters/Lucilla/Lucilla-HA-3A_IN_R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "Z",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucilla-R-A",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lucilla/Lucilla-R-A_white.png",
+      "maskFilePath": "characters/Lucilla/Lucilla-R-A_mask.png",
+      "originFilePath": "characters/Lucilla/Lucilla-R-A.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "Lucilla-R-ENH",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/Lucilla/Lucilla-R-ENH_white.png",
+      "maskFilePath": "characters/Lucilla/Lucilla-R-ENH_mask.png",
+      "originFilePath": "characters/Lucilla/Lucilla-R-ENH.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}

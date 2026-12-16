@@ -1,0 +1,56 @@
+{
+  "id": "TheShorekeeper",
+  "nameCn": "守岸人",
+  "nameEn": "TheShorekeeper",
+  "element": "LIGHT",
+  "assets": [
+    {
+      "id": "TheShorekeeper_Head",
+      "kind": "PORTRAIT",
+      "nameCn": "",
+      "bgrFilePath": "characters/TheShorekeeper/TheShorekeeper_Head_BGR.png",
+      "maskFilePath": "characters/TheShorekeeper/TheShorekeeper_Head_mask.png",
+      "originFilePath": "characters/TheShorekeeper/TheShorekeeper_Head.png",
+      "defaultRegion": "CHAR_SWITCH",
+      "skillKey": "",
+      "match": {
+        "strategy": "COLOR_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "TheShorekeeper-E",
+      "kind": "SKILL",
+      "nameCn": "E",
+      "bgrFilePath": "characters/TheShorekeeper/TheShorekeeper-E_white.png",
+      "maskFilePath": "characters/TheShorekeeper/TheShorekeeper-E_mask.png",
+      "originFilePath": "characters/TheShorekeeper/TheShorekeeper-E.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "E",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    },
+    {
+      "id": "TheShorekeeper-R",
+      "kind": "ULT",
+      "nameCn": "R",
+      "bgrFilePath": "characters/TheShorekeeper/TheShorekeeper-R_white.png",
+      "maskFilePath": "characters/TheShorekeeper/TheShorekeeper-R_mask.png",
+      "originFilePath": "characters/TheShorekeeper/TheShorekeeper-R.png",
+      "defaultRegion": "SKILL_BAR",
+      "skillKey": "R",
+      "match": {
+        "strategy": "WHITE_MASK",
+        "confidenceThreshold": 0.75
+      },
+      "description": "",
+      "notes": ""
+    }
+  ]
+}
