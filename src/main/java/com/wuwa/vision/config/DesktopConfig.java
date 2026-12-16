@@ -432,19 +432,10 @@ public class DesktopConfig {
                                          OverlayConfigService overlaySettings,
                                          CalibrationPanelConfigService calibSettings,
                                          ControlPanelConfigService controlSettings) {
+        // 引擎控制不在托盘重复放：开始/停止走「轴控制面板」
         return new TrayMenuWindow(Arrays.asList(
-                // 引擎控制不在托盘重复放：开始/停止走「轴控制面板」
-                Item.toggle(ItemIcon.EYE, "轴展示面板", overlaySettings.isVisible(),
-                        checked -> {
-                            if (checked) {
-                                overlay.show();
-                            } else {
-                                overlay.hide();
-                            }
-                        }),
-                // 允许拖动轴展示面板：默认关（= 鼠标穿透，不挡游戏操作）；勾选后可拖拽挪位置
-                Item.toggle(ItemIcon.DRAG, "允许拖动轴展示面板", false,
-                        checked -> overlay.setClickThrough(!checked)),
+                // 截取区域编辑器：CHAR_SWITCH / SKILL_BAR 可视化拖动，松手写回 capture-regions.json
+                Item.command(ItemIcon.REGION, "截取区域编辑器", regionEditor::toggle),
                 // 匹配标定面板：与提示悬浮窗解耦，显隐按 config 还原
                 Item.toggle(ItemIcon.TARGET, "标定面板", calibSettings.isVisible(),
                         checked -> {
@@ -452,6 +443,17 @@ public class DesktopConfig {
                                 calibPanel.show();
                             } else {
                                 calibPanel.hide();
+                            }
+                        }),
+                // 允许拖动轴展示面板：默认关（= 鼠标穿透，不挡游戏操作）；勾选后可拖拽挪位置
+                Item.toggle(ItemIcon.DRAG, "允许拖动轴展示面板", false,
+                        checked -> overlay.setClickThrough(!checked)),
+                Item.toggle(ItemIcon.EYE, "轴展示面板", overlaySettings.isVisible(),
+                        checked -> {
+                            if (checked) {
+                                overlay.show();
+                            } else {
+                                overlay.hide();
                             }
                         }),
                 // 轴控制面板：极简开始/停止遥控器，显隐按 config 还原
@@ -463,8 +465,6 @@ public class DesktopConfig {
                                 controlPanel.hide();
                             }
                         }),
-                // 截取区域编辑器：CHAR_SWITCH / SKILL_BAR 可视化拖动，松手写回 capture-regions.json
-                Item.command(ItemIcon.REGION, "截取区域编辑器", regionEditor::toggle),
                 Item.separator(),
                 Item.command(ItemIcon.SLIDERS, "打开网页控制台", this::openConfigPanel),
                 Item.separator(),
