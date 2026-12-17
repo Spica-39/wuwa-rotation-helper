@@ -1,3 +1,9 @@
+# ==================== 应用元信息 ====================
+# 版本号唯一来源是 pom.xml 的 <version>：Maven 构建时由资源过滤把 pom 的 version 填进来。
+# 不要在 Java、web/package.json 或脚本里再写死版本号。
+app:
+  version: "@project.version@"
+
 server:
   port: 18080
   # 只监听本机回环地址：配置面板只给本机浏览器用，不需要对外开端口，

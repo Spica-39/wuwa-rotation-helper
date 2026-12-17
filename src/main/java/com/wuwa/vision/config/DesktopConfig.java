@@ -257,6 +257,7 @@ public class DesktopConfig {
      * @param overlaySettings 悬浮窗显隐/位置配置
      * @param calibSettings   标定面板显隐/位置配置
      * @param controlSettings 控制面板显隐/位置配置
+     * @param appProperties   应用元信息配置（版本号来源 pom.xml）
      */
     @Bean
     public CommandLineRunner onStartup(OverlayWindow overlay, RotationEngine engine,
@@ -265,7 +266,8 @@ public class DesktopConfig {
                                        RegionEditorWindow regionEditor,
                                        OverlayConfigService overlaySettings,
                                        CalibrationPanelConfigService calibSettings,
-                                       ControlPanelConfigService controlSettings) {
+                                       ControlPanelConfigService controlSettings,
+                                       AppProperties appProperties) {
         return args -> {
             // 0. 菜单只建一次：托盘右键与悬浮窗右键共用同一套菜单项
             //    勾选初值 = config 显隐（首次启动 config 无此键 → 默认 true 全部展示）
@@ -313,7 +315,7 @@ public class DesktopConfig {
 
             // 4. 打印访问地址
             log.info("========================================");
-            log.info("  Wuwa Rotation Helper v0.1.0 已启动");
+            log.info("  Wuwa Rotation Helper v{} 已启动", appProperties.getVersion());
             log.info("  配置面板: http://localhost:18080");
             log.info("  接口测试面板: http://localhost:18080/doc.html");
             log.info("  纯视觉识图模式（无键盘监听）");

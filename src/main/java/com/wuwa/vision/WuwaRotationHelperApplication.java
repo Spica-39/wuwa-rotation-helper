@@ -1,5 +1,6 @@
 package com.wuwa.vision;
 
+import com.wuwa.vision.config.AppProperties;
 import com.wuwa.vision.config.WuwaVisionProperties;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -31,7 +32,7 @@ import java.util.concurrent.TimeUnit;
  * <p>桌面组件 Bean 装配见 {@link com.wuwa.vision.config.DesktopConfig}。
  */
 @SpringBootApplication
-@EnableConfigurationProperties(WuwaVisionProperties.class)
+@EnableConfigurationProperties({WuwaVisionProperties.class, AppProperties.class})
 public class WuwaRotationHelperApplication {
 
     private static final Logger log = LoggerFactory.getLogger(WuwaRotationHelperApplication.class);

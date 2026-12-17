@@ -24,6 +24,12 @@ import springfox.documentation.spring.web.plugins.Docket;
 @EnableKnife4j
 public class SwaggerConfig {
 
+    private final AppProperties appProperties;
+
+    public SwaggerConfig(AppProperties appProperties) {
+        this.appProperties = appProperties;
+    }
+
     @Bean
     public Docket apiDocket() {
         return new Docket(DocumentationType.SWAGGER_2)
@@ -38,7 +44,7 @@ public class SwaggerConfig {
         return new ApiInfoBuilder()
                 .title("Wuwa Rotation Helper API")
                 .description("鸣潮视觉辅助 — 本地识图 + 悬浮窗 + Web 配置面板")
-                .version("0.1.0")
+                .version(appProperties.getVersion())
                 .build();
     }
 }

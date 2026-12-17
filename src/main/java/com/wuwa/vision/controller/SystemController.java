@@ -1,5 +1,6 @@
 package com.wuwa.vision.controller;
 
+import com.wuwa.vision.config.AppProperties;
 import com.wuwa.vision.config.DesktopConfig;
 import com.wuwa.vision.config.EnvDiagnostics;
 import com.wuwa.vision.overlay.OverlayWindow;
@@ -34,10 +35,12 @@ public class SystemController {
 
     private final OverlayWindow overlay;
     private final DesktopConfig desktopConfig;
+    private final AppProperties appProperties;
 
-    public SystemController(OverlayWindow overlay, DesktopConfig desktopConfig) {
+    public SystemController(OverlayWindow overlay, DesktopConfig desktopConfig, AppProperties appProperties) {
         this.overlay = overlay;
         this.desktopConfig = desktopConfig;
+        this.appProperties = appProperties;
     }
 
     @ApiOperation("程序状态自检（版本、端口、托盘是否注册成功）")
@@ -45,7 +48,7 @@ public class SystemController {
     public ResponseEntity<Map<String, Object>> status() {
         Map<String, Object> body = new LinkedHashMap<>();
         body.put("app", "Wuwa Rotation Helper");
-        body.put("version", "0.1.0");
+        body.put("version", appProperties.getVersion());
         body.put("pid", ProcessHandleCompat.pid());
         body.put("workingDir", System.getProperty("user.dir"));
         body.put("javaVersion", System.getProperty("java.version"));
