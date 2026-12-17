@@ -11,7 +11,9 @@
         <n-button secondary type="warning" @click="validateAssets()"
           >校验</n-button
         >
+        <!-- 暂时隐藏：只重新加载内存中的资源档案索引，对识别没有影响
         <n-button secondary @click="reloadAssets()">重新扫描</n-button>
+        -->
       </div>
     </header>
 
@@ -385,17 +387,17 @@ async function validateAssets() {
   showValidate.value = true;
 }
 
-// ── 重新扫描 ──────────────────────────────────
-async function reloadAssets() {
-  const resp = await fetch("/api/assets/reload", { method: "POST" });
-  const data = await resp.json();
-  if (resp.ok) {
-    message.success("已重新加载 " + data.count + " 个角色");
-    loadCharacters();
-  } else {
-    message.error("重载失败: " + (data.error || ""));
-  }
-}
+// ── 重新扫描（暂时隐藏：仅重载内存中的资源档案索引，后端接口保留） ──
+// async function reloadAssets() {
+//   const resp = await fetch("/api/assets/reload", { method: "POST" });
+//   const data = await resp.json();
+//   if (resp.ok) {
+//     message.success("已重新加载 " + data.count + " 个角色");
+//     loadCharacters();
+//   } else {
+//     message.error("重载失败: " + (data.error || ""));
+//   }
+// }
 
 onMounted(loadCharacters);
 </script>

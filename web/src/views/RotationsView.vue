@@ -8,7 +8,7 @@
         </div>
       </div>
       <div class="page-hero-actions">
-        <n-button secondary @click="reloadRotations()">刷新</n-button>
+        <n-button secondary @click="rescanRotations()">刷新</n-button>
         <n-button type="primary" @click="showImport = true">导入轴</n-button>
       </div>
     </header>
@@ -502,6 +502,22 @@ const selectedAction = computed(() => {
 async function reloadRotations() {
   const resp = await fetch("/api/rotations");
   rotations.value = await resp.json();
+}
+
+// ── 刷新按钮：先让后端重新扫描 rotations 目录，再拉取列表 ──
+async function rescanRotations() {
+  try {
+    const resp = await fetch("/api/rotations/reload", { method: "POST" });
+    const data = await resp.json().catch(() => ({}));
+    if (!resp.ok) {
+      message.error("刷新失败: " + (data.error || ""));
+      return;
+    }
+    await reloadRotations();
+    message.success("已刷新，共 " + data.count + " 个轴");
+  } catch (e) {
+    message.error("刷新失败: 网络错误");
+  }
 }
 
 // ── 重新编辑：确认后跳转轴编辑器（编辑器为空才放行） ──
