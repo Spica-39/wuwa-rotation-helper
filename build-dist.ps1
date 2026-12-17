@@ -53,15 +53,18 @@ Set-Location $root
 function Write-Step($msg) { Write-Host "`n=== $msg ===" -ForegroundColor Cyan }
 
 # ---------------------------------------------------------------- 版本号
-$pomText = Get-Content -LiteralPath (Join-Path $root 'pom.xml') -Raw
+# 用 XML 解析，不要用正则匹配相邻的 <artifactId> 和 <version>：
+# 两者之间夹一行注释或换行就会匹配失败（改 pom 注释时踩过）。
+$pomXml = New-Object System.Xml.XmlDocument
+$pomXml.Load((Join-Path $root 'pom.xml'))
 if (-not $Version) {
-    $m = [regex]::Match($pomText, '<artifactId>wuwa-rotation-helper</artifactId>\s*<version>([^<]+)</version>')
-    if (-not $m.Success) { throw '无法从 pom.xml 解析版本号，请用 -Version 显式指定' }
-    $Version = $m.Groups[1].Value -replace '-SNAPSHOT$', ''
+    $versionNode = $pomXml.SelectSingleNode("/*[local-name()='project']/*[local-name()='version']")
+    if (-not $versionNode -or -not $versionNode.InnerText.Trim()) { throw '无法从 pom.xml 解析版本号，请用 -Version 显式指定' }
+    $Version = $versionNode.InnerText.Trim() -replace '-SNAPSHOT$', ''
 }
-# jar 的基名，跟 pom 的 <app.binary> 保持一致
-$mBin = [regex]::Match($pomText, '<app\.binary>([^<]+)</app\.binary>')
-$binary = if ($mBin.Success) { $mBin.Groups[1].Value } else { 'WuwaRotationHelper' }
+# jar 的基名，跟 pom 的 properties/app.binary 保持一致
+$binaryNode = $pomXml.SelectSingleNode("/*[local-name()='project']/*[local-name()='properties']/*[local-name()='app.binary']")
+$binary = if ($binaryNode -and $binaryNode.InnerText.Trim()) { $binaryNode.InnerText.Trim() } else { 'WuwaRotationHelper' }
 $pkgName = "$binary-$Version-win64"
 Write-Host "版本: $Version   包名: $pkgName   jar: $binary.jar"
 
