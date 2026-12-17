@@ -23,7 +23,7 @@ import java.util.List;
 public class Rotation {
 
     /**
-     * 轴名称
+     * 兼容字段：不参与识别。后端扫描/导入时同步为文件名（去 .json），即轴的唯一标识。
      */
     private String name;
 

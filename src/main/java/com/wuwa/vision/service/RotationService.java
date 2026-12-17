@@ -23,8 +23,8 @@ import java.util.stream.Collectors;
  * <p>
  * 轴文件存放在 {user.dir}/rotations/ 目录，服务启动时自动扫描。
  * <p>
- * 存储 key 即文件名（去掉 .json）；正常保存后 key 与轴名称（JSON 的 name）一致，
- * 历史数据的文件名可能与 name 不同。
+ * 存储 key 即文件名（去掉 .json），是轴的唯一标识；JSON 的 name 字段仅保留作兼容用途，
+ * 不参与识别，扫描/导入时会统一同步为文件名。
  */
 @Slf4j
 @Service
@@ -87,14 +87,14 @@ public class RotationService {
     }
 
     /**
-     * 根据存储 key 获取完整轴数据（新保存的轴 key 等于轴名称）
+     * 根据存储 key（轴文件名去 .json）获取完整轴数据
      */
     public Rotation getByKey(String key) {
         return store.get(key);
     }
 
     /**
-     * 查找与名称仅大小写不同的已存在 key（Windows 文件系统不区分大小写）
+     * 查找与给定 key 仅大小写不同的已存在 key（Windows 文件系统不区分大小写）
      */
     public String findKeyIgnoreCase(String name) {
         for (String key : store.keySet()) {
@@ -106,11 +106,11 @@ public class RotationService {
     }
 
     /**
-     * 导入轴（JSON 字符串），key 同时作为存储文件名和轴名称
+     * 导入轴（JSON 字符串），key 为轴文件名（去 .json），是轴的唯一标识
      */
     public Rotation importFromJson(String key, String json) throws IOException {
         Rotation rotation = jsonMapper.readValue(json, Rotation.class);
-        // 轴名称即唯一标识：以路径中的名称为准，保证文件名、列表查重与 JSON 一致
+        // 文件名即唯一标识：name 仅是保留的兼容字段，始终写成与文件名一致
         rotation.setName(key);
 
         // 创建时间由后端维护：更新已有轴时沿用原值，新轴则用当前时间（也接受导入 JSON 里自带的值）
@@ -174,10 +174,13 @@ public class RotationService {
 
         for (File file : files) {
             try {
-                Rotation r = jsonMapper.readValue(file, Rotation.class);
                 String key = file.getName().replace(".json", "");
+                Rotation r = jsonMapper.readValue(file, Rotation.class);
+                // 文件名是唯一标识；name 不参与识别，内存中统一同步为文件名，
+                // 这样引擎提示、控制台「当前轴」等既有读取 name 的地方也显示文件名
+                r.setName(key);
                 store.put(key, r);
-                log.debug("加载轴: {} ({})", r.getName(), key);
+                log.debug("加载轴: {}", key);
             } catch (IOException e) {
                 log.warn("解析轴文件失败: {}", file.getName(), e);
             }

@@ -25,8 +25,8 @@ import java.util.regex.Pattern;
 /**
  * 轴管理 REST API。
  *
- * <p>轴名称即业务唯一标识；正常保存后，它与存储 key（rotations/{key}.json 的文件名）一致。
- * 历史数据的文件名可能与 JSON 中的 name 不同，因此文件读写接口的路径参数仍称 key。
+ * <p>轴文件名（去掉 .json）即唯一标识，同时也是存储 key；JSON 中的 name 仅为保留的兼容字段，
+ * 不参与识别（扫描/导入时后端会把它同步为文件名）。
  */
 @Slf4j
 @Api(tags = "轴管理 API")
@@ -36,7 +36,7 @@ import java.util.regex.Pattern;
 public class RotationController {
 
     /**
-     * 轴名称即存储文件名：限制长度、字符集并避开 Windows 保留名
+     * 轴文件名即存储 key：限制长度、字符集并避开 Windows 保留名
      */
     private static final int ROTATION_NAME_MAX = 40;
     private static final Pattern ROTATION_NAME_PATTERN =
@@ -61,7 +61,7 @@ public class RotationController {
     @ApiOperation("获取单个轴详情")
     @GetMapping("/{key}")
     public ResponseEntity<?> get(
-            @ApiParam("轴名称 / 存储 key（新数据两者一致，历史数据可能不同）")
+            @ApiParam("轴文件名 / 存储 key（文件名去 .json）")
             @PathVariable String key) {
         Rotation rotation = rotationService.getByKey(key);
         if (rotation == null) {
@@ -73,7 +73,7 @@ public class RotationController {
     @ApiOperation("导入轴（JSON body）")
     @PostMapping("/{name}")
     public ResponseEntity<StatusResponse> importRotation(
-            @ApiParam("轴名称（唯一标识，同时作为存储文件名）") @PathVariable String name,
+            @ApiParam("轴文件名（唯一标识，会存储为同名 .json，不含扩展名）") @PathVariable String name,
             @ApiParam("轴定义 JSON") @RequestBody String json) {
         // 名称直接作为存储文件名，必须先校验，避免非法字符与路径穿越
         String key = name == null ? "" : name.trim();
@@ -86,7 +86,7 @@ public class RotationController {
         String caseKey = rotationService.findKeyIgnoreCase(key);
         if (caseKey != null && !caseKey.equals(key)) {
             return ResponseEntity.badRequest().body(new StatusResponse()
-                    .setError("已存在轴「" + caseKey + "」，名称仅大小写不同，请换一个"));
+                    .setError("已存在轴文件「" + caseKey + "」，文件名仅大小写不同，请换一个"));
         }
         try {
             Rotation rotation = rotationService.importFromJson(key, json);
@@ -102,7 +102,7 @@ public class RotationController {
     @ApiOperation("删除轴")
     @DeleteMapping("/{key}")
     public ResponseEntity<StatusResponse> delete(
-            @ApiParam("轴名称 / 存储 key") @PathVariable String key) {
+            @ApiParam("轴文件名 / 存储 key") @PathVariable String key) {
         if (rotationService.delete(key)) {
             return ResponseEntity.ok(new StatusResponse().setStatus("deleted"));
         }
@@ -112,7 +112,7 @@ public class RotationController {
     @ApiOperation("加载轴到引擎")
     @PostMapping("/{key}/load")
     public ResponseEntity<StatusResponse> load(
-            @ApiParam("轴名称 / 存储 key") @PathVariable String key) {
+            @ApiParam("轴文件名 / 存储 key") @PathVariable String key) {
         Rotation rotation = rotationService.getByKey(key);
         if (rotation == null) {
             return ResponseEntity.notFound().build();
@@ -134,20 +134,20 @@ public class RotationController {
     }
 
     /**
-     * 轴名称合法返回 null，否则返回错误文案（与前端 EditorView 的规则一致）
+     * 轴文件名合法返回 null，否则返回错误文案（与前端 EditorView 的规则一致）
      */
     private String validateRotationName(String name) {
         if (name.isEmpty()) {
-            return "轴名称不能为空";
+            return "轴文件名不能为空";
         }
         if (name.codePointCount(0, name.length()) > ROTATION_NAME_MAX) {
-            return "轴名称不能超过 " + ROTATION_NAME_MAX + " 个字符";
+            return "轴文件名不能超过 " + ROTATION_NAME_MAX + " 个字符";
         }
         if (!ROTATION_NAME_PATTERN.matcher(name).matches()) {
-            return "轴名称只能包含中文、字母、数字、空格、-、_";
+            return "轴文件名只能包含中文、字母、数字、空格、-、_";
         }
         if (RESERVED_NAMES.contains(name.toLowerCase(Locale.ROOT))) {
-            return "该名称是系统保留名，请换一个";
+            return "该文件名是系统保留名，请换一个";
         }
         return null;
     }

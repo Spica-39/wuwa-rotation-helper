@@ -234,8 +234,8 @@
           <div class="meta-row mb-3">
             <n-input
               size="small"
-              v-model:value="rotationName"
-              placeholder="轴名称（唯一标识）"
+              v-model:value="rotationFileKey"
+              placeholder="轴文件名（唯一标识，不含 .json）"
               :maxlength="ROTATION_NAME_MAX"
               :allow-input="isRotationNameInputAllowed"
             />
@@ -258,7 +258,7 @@
               >
             </div>
             <div class="meta-hint">
-              轴名称即唯一标识 · 仅支持中文、字母、数字、空格、-、_（最多
+              轴文件名即唯一标识（存储为同名 .json）· 仅支持中文、字母、数字、空格、-、_（最多
               {{ ROTATION_NAME_MAX }} 字）
             </div>
           </div>
@@ -885,10 +885,10 @@ const rotationData = reactive({
   characterSequences: [],
 });
 
-const rotationName = ref("");
+const rotationFileKey = ref("");
 const rotationAuthor = ref("");
 const rotationVersion = ref("2.4");
-// 当前编辑轴在轴管理中的唯一标识（轴名称）；新建时为 null
+// 当前编辑轴的唯一标识（存储文件名去 .json）；新建时为 null
 const savedRotationKey = ref(null);
 
 // ═══════════════════════════════════════════
@@ -2635,7 +2635,8 @@ function buildRotationJson() {
     }
   }
 
-  rotationData.name = rotationName.value || "未命名轴";
+  // name 仅是保留的兼容字段，跟随文件名，不参与轴管理展示、查重或编辑定位
+  rotationData.name = rotationFileKey.value || "未命名轴";
   rotationData.author = rotationAuthor.value || "Anonymous";
   rotationData.gameVersion = rotationVersion.value || "2.4";
 
@@ -2705,22 +2706,22 @@ function buildRotationJson() {
   return JSON.stringify(output, (k, v) => (v === undefined ? null : v), 2);
 }
 
-/** 轴名称 = 轴在轴管理中的唯一标识，同时也是存储文件名 */
+/** 轴文件名（去 .json）= 轴在轴管理中的唯一标识，同时也是存储 key；name 字段不参与 */
 const ROTATION_NAME_MAX = 40;
 const ROTATION_NAME_PATTERN = /^[\p{L}\p{N} _-]+$/u;
 const ROTATION_RESERVED_NAMES = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i;
 
-/** 校验轴名称；返回错误文案，空串表示合法 */
+/** 校验轴文件名；返回错误文案，空串表示合法 */
 function validateRotationName(name) {
-  if (!name) return "请先填写轴名称，轴名称将作为轴管理中的唯一标识！";
+  if (!name) return "请先填写轴文件名，它将作为轴管理中的唯一标识！";
   if ([...name].length > ROTATION_NAME_MAX) {
-    return `轴名称不能超过 ${ROTATION_NAME_MAX} 个字符`;
+    return `轴文件名不能超过 ${ROTATION_NAME_MAX} 个字符`;
   }
   if (!ROTATION_NAME_PATTERN.test(name)) {
-    return "轴名称只能包含中文、字母、数字、空格、-、_";
+    return "轴文件名只能包含中文、字母、数字、空格、-、_";
   }
   if (ROTATION_RESERVED_NAMES.test(name)) {
-    return "该名称是系统保留名，请换一个";
+    return "该文件名是系统保留名，请换一个";
   }
   return "";
 }
@@ -2733,15 +2734,15 @@ function isRotationNameInputAllowed(value) {
   );
 }
 
-/** 校验 + 构建 + 写入轴管理；轴名称就是唯一标识（存储文件名） */
+/** 校验 + 构建 + 写入轴管理；文件名（去 .json）就是唯一标识（存储 key） */
 async function saveToManager() {
-  const name = rotationName.value.trim();
+  const name = rotationFileKey.value.trim();
   const nameError = validateRotationName(name);
   if (nameError) {
     message.warning(nameError);
     return;
   }
-  if (rotationName.value !== name) rotationName.value = name;
+  if (rotationFileKey.value !== name) rotationFileKey.value = name;
 
   const json = buildRotationJson();
   if (json == null) return;
@@ -2751,50 +2752,46 @@ async function saveToManager() {
 
   // Windows/macOS 文件名不区分大小写，仅改大小写会让新旧文件互相覆盖
   if (isRename && currentKey.toLowerCase() === name.toLowerCase()) {
-    message.warning("暂不支持只修改名称大小写，请换一个名称");
+    message.warning("暂不支持只修改文件名大小写，请换一个文件名");
     return;
   }
 
-  // 新建或改名：目标名称已被其他轴占用时处理
+  // 新建或改名：目标文件名已被其他轴占用时处理（只按 id 查，不看 JSON 的 name）
   if (!currentKey || isRename) {
-    const existing = await findRotationByName(name);
+    const existing = await findRotationByKey(name);
     if (existing && existing.id !== currentKey) {
-      const exact = existing.name === name || existing.id === name;
+      const exact = existing.id === name;
       if (!exact) {
         // 大小写不同的同名轴在 Windows 上会落到同一个文件
         message.warning(
-          `已存在轴「${existing.name || existing.id}」，名称仅大小写不同，请换一个`,
+          `已存在轴文件「${existing.id}」，文件名仅大小写不同，请换一个`,
         );
         return;
       }
       if (isRename) {
         // 改名不合并：避免把两个轴的内容混在一起
-        message.warning(`轴名称「${name}」已被占用，请换一个名称`);
+        message.warning(`轴文件名「${name}」已被占用，请换一个文件名`);
         return;
       }
       dialog.warning({
         title: "覆盖已有轴？",
-        content: `轴管理中已存在轴「${existing.name || name}」，继续保存会覆盖它的原有内容。确定覆盖吗？`,
+        content: `轴管理中已存在轴「${existing.id}」，继续保存会覆盖它的原有内容。确定覆盖吗？`,
         positiveText: "覆盖",
         negativeText: "取消",
         onPositiveClick: () =>
-          persistRotation(name, name, json, {
-            overwrite: true,
-            // 历史轴的文件名可能与名称不同：写入新文件后清掉旧记录
-            removeKey: existing.id !== name ? existing.id : null,
-          }),
+          persistRotation(name, json, { overwrite: true }),
       });
       return;
     }
   }
 
-  // 改名或历史 slug 文件名：写入名称文件后删除旧记录
+  // 改文件名：写入新文件后删除旧文件
   const removeKey = currentKey && currentKey !== name ? currentKey : null;
-  await persistRotation(name, name, json, { overwrite: false, removeKey });
+  await persistRotation(name, json, { overwrite: false, removeKey });
 }
 
-/** 按名称查重（名称是唯一标识；兼容文件名与名称不一致的历史轴） */
-async function findRotationByName(name) {
+/** 按文件名 key 查重（文件名是唯一标识，JSON 的 name 字段不参与） */
+async function findRotationByKey(name) {
   try {
     const resp = await fetch("/api/rotations");
     if (!resp.ok) return null;
@@ -2803,26 +2800,20 @@ async function findRotationByName(name) {
     const lower = name.toLowerCase();
     return (
       // 精确命中优先
-      list.find((r) => r && (r.name === name || r.id === name)) ||
+      list.find((r) => r && r.id === name) ||
       // 再找仅大小写不同的记录，交给调用方决定是否拒绝
-      list.find(
-        (r) =>
-          r &&
-          ((r.name && r.name.toLowerCase() === lower) ||
-            (r.id && r.id.toLowerCase() === lower)),
-      ) ||
+      list.find((r) => r && r.id && r.id.toLowerCase() === lower) ||
       null
     );
   } catch {
-    // 查重请求失败不阻断保存，继续以名称为 key 写入
+    // 查重请求失败不阻断保存，继续以文件名为 key 写入
     return null;
   }
 }
 
-/** 真正写入轴文件；成功后按需删除旧记录（改名 / 历史文件名迁移） */
+/** 真正写入轴文件；成功后按需删除旧文件（改文件名时） */
 async function persistRotation(
   key,
-  name,
   json,
   { overwrite = false, removeKey = null } = {},
 ) {
@@ -2852,7 +2843,8 @@ async function persistRotation(
       }
     }
 
-    const label = data.name || name;
+    // 展示只认文件名 key，不读取后端返回的 JSON name 字段
+    const label = key;
     message.success(
       overwrite ? `已覆盖轴：${label}` : `已保存到轴管理：${label}`,
     );
@@ -2884,12 +2876,12 @@ function cleanCondition(cond) {
 function clearAll() {
   dialog.warning({
     title: "清空编辑器",
-    content: "确定清空整个编辑器？轴名称、编排、属性要求、选中角色等都会重置。",
+    content: "确定清空整个编辑器？轴文件名、编排、属性要求、选中角色等都会重置。",
     positiveText: "清空",
     negativeText: "取消",
     onPositiveClick: () => {
       // 轴基本信息
-      rotationName.value = "";
+      rotationFileKey.value = "";
       rotationAuthor.value = "";
       rotationVersion.value = "2.4";
       rotationData.name = "";
@@ -2945,7 +2937,7 @@ onUnmounted(() => {
   onDocDragEnd();
 });
 
-// ── 从轴管理「编辑」跳入：?load=轴名称 ──────────
+// ── 从轴管理「编辑」跳入：?load=轴文件名 ──────────
 // 编辑器被 keep-alive 缓存，再次带 load 跳入时组件可能已挂载，靠 watch 兜底
 watch(
   () => route.query.load,
@@ -2964,7 +2956,7 @@ async function loadRotationForEdit(id) {
     }
     const data = await resp.json();
     applyRotationForEdit(data, id);
-    message.success(`已加载「${data.name || id}」，可在原基础上编辑`);
+    message.success(`已加载「${id}」，可在原基础上编辑`);
   } catch (e) {
     message.error("加载轴失败：网络错误");
   }
@@ -2977,7 +2969,8 @@ function maybeLoadFromQuery() {
 
 /** 轴 JSON → 编辑器内部结构，整体覆盖当前编排 */
 function applyRotationForEdit(data, id) {
-  rotationName.value = data.name || "";
+  // 文件名才是唯一标识：编辑时锁定打开的文件，JSON 的 name 不参与
+  rotationFileKey.value = id;
   rotationAuthor.value = data.author || "";
   rotationVersion.value = data.gameVersion || "2.4";
 
@@ -3032,7 +3025,7 @@ function applyRotationForEdit(data, id) {
   });
 
   selectedAction.value = null;
-  // 再保存 = 更新同一轴（轴名称即唯一标识）；createdAt 由后端维护，改名时原样带回
+  // 再保存 = 写回同一文件（文件名即唯一标识）；createdAt 由后端维护，改文件名时原样带回
   rotationData.createdAt = data.createdAt || null;
   savedRotationKey.value = id;
 }
@@ -3405,7 +3398,7 @@ watch(
   align-items: center;
   gap: 8px;
 }
-/* 轴名称规则提示：独占一行，不挤压输入框 */
+/* 轴文件名规则提示：独占一行，不挤压输入框 */
 .meta-hint {
   grid-column: 1 / -1;
   font-size: 12px;

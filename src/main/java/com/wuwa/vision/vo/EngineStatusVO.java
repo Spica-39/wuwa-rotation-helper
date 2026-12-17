@@ -38,7 +38,7 @@ public class EngineStatusVO {
     private long countdownRemainingMs;
 
     /**
-     * 当前加载的轴名称，未加载时为 null
+     * 当前加载的轴文件名（去 .json），未加载时为 null（字段名保留以兼容前端）
      */
     private String rotationName;
 

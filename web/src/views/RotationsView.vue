@@ -29,7 +29,7 @@
       >
         <template #header>
           <div class="rotation-card-head">
-            <span class="rotation-title">{{ r.name }}</span>
+            <span class="rotation-title">{{ r.id }}</span>
             <span class="rotation-hint">流程可视化</span>
           </div>
         </template>
@@ -68,7 +68,7 @@
               class="grow"
               tertiary
               type="primary"
-              @click.stop="confirmReedit(r.id, r.name)"
+              @click.stop="confirmReedit(r.id)"
               >编辑</n-button
             >
           </n-flex>
@@ -85,7 +85,7 @@
       :bordered="false"
     >
       <n-form label-placement="top">
-        <n-form-item label="轴名称（唯一标识）">
+        <n-form-item label="轴文件名（唯一标识）">
           <n-input
             v-model:value="importId"
             placeholder="例如：今汐速切"
@@ -94,7 +94,7 @@
           />
         </n-form-item>
         <div class="import-hint">
-          轴名称即唯一标识，导入后会同步为 JSON 中的 name；同名轴将被覆盖。
+          以文件名作为唯一标识（不含 .json），同名文件将被覆盖；JSON 里的 name 字段仅保留，不参与识别。
         </div>
         <n-form-item label="JSON 内容">
           <n-input
@@ -409,7 +409,7 @@ const importJson = ref("");
 const showImport = ref(false);
 const showDetailModal = ref(false);
 
-// 轴名称即存储文件名，只允许文件名安全的字符
+// 轴文件名（去 .json）即唯一标识，只允许文件名安全的字符
 const ROTATION_NAME_MAX = 40;
 const ROTATION_NAME_PATTERN = /^[\p{L}\p{N} _-]+$/u;
 const ROTATION_RESERVED_NAMES = /^(con|prn|aux|nul|com[1-9]|lpt[1-9])$/i;
@@ -521,10 +521,10 @@ async function rescanRotations() {
 }
 
 // ── 重新编辑：确认后跳转轴编辑器（编辑器为空才放行） ──
-function confirmReedit(id, name) {
+function confirmReedit(id) {
   dialog.warning({
     title: "重新编辑",
-    content: `是否将「${name}」加载到轴编辑器重新编辑？`,
+    content: `是否将「${id}」加载到轴编辑器重新编辑？`,
     positiveText: "去编辑",
     negativeText: "取消",
     onPositiveClick: () => {
@@ -542,7 +542,7 @@ async function showDetail(id) {
   currentDetailId.value = id;
   const resp = await fetch("/api/rotations/" + encodeURIComponent(id));
   const data = await resp.json();
-  detailTitle.value = data.name || id;
+  detailTitle.value = id;
   detailJson.value = JSON.stringify(data, null, 2);
   showDetailModal.value = true;
 }
@@ -562,7 +562,7 @@ async function showVisual(id) {
     return;
   }
   const data = await resp.json();
-  visualTitle.value = `轴流程 — ${data.name || id}`;
+  visualTitle.value = `轴流程 — ${id}`;
   visualData.value = data;
 }
 
@@ -653,7 +653,7 @@ async function loadDirect(id) {
     },
   );
   const data = await resp.json();
-  if (resp.ok) message.success("已加载: " + data.name);
+  if (resp.ok) message.success("已加载: " + id);
   else message.error("加载失败: " + (data.error || ""));
 }
 
@@ -693,19 +693,19 @@ async function importRotation() {
   const id = importId.value.trim();
   const json = importJson.value.trim();
   if (!id || !json) {
-    message.warning("请填写轴名称和 JSON");
+    message.warning("请填写轴文件名和 JSON");
     return;
   }
   if (!ROTATION_NAME_PATTERN.test(id)) {
-    message.warning("轴名称只能包含中文、字母、数字、空格、-、_");
+    message.warning("轴文件名只能包含中文、字母、数字、空格、-、_");
     return;
   }
   if ([...id].length > ROTATION_NAME_MAX) {
-    message.warning(`轴名称不能超过 ${ROTATION_NAME_MAX} 个字符`);
+    message.warning(`轴文件名不能超过 ${ROTATION_NAME_MAX} 个字符`);
     return;
   }
   if (ROTATION_RESERVED_NAMES.test(id)) {
-    message.warning("该名称是系统保留名，请换一个");
+    message.warning("该文件名是系统保留名，请换一个");
     return;
   }
   const resp = await fetch("/api/rotations/" + encodeURIComponent(id), {
@@ -715,7 +715,7 @@ async function importRotation() {
   });
   const data = await resp.json();
   if (resp.ok) {
-    message.success("导入成功: " + (data.name || id));
+    message.success("导入成功: " + id);
     showImport.value = false;
     reloadRotations();
   } else {

@@ -21,12 +21,12 @@ import java.util.List;
 public class RotationSummaryVO {
 
     /**
-     * 存储 key（文件名去掉 .json 后缀）；新保存的轴与 name 相同，历史数据可能不同。
+     * 存储 key（文件名去掉 .json 后缀），也是轴管理唯一使用的标识。
      */
     private String id;
 
     /**
-     * 轴名称（业务唯一标识）；正常保存后与 id 相同，如 "今汐-散华-维里奈"。
+     * 兼容字段，与 id（文件名）相同；前端不再读取它做识别或展示。
      */
     private String name;
 
