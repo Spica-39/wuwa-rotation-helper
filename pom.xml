@@ -14,7 +14,7 @@
     <groupId>com.wuwa</groupId>
     <artifactId>wuwa-rotation-helper</artifactId>
     <!-- 版本号唯一来源：应用展示、API、Swagger、打包脚本都从这一行取，改版本只改这里 -->
-    <version>0.7.0</version>
+    <version>0.7.1</version>
     <packaging>jar</packaging>
 
     <name>Wuwa Rotation Helper</name>
