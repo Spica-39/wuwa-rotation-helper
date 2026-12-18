@@ -203,19 +203,32 @@ public final class MatHelper {
      * @return 模板 Mat，调用方负责释放；若所有方式均失败则返回空 Mat
      */
     public static Mat loadTemplate(String path) {
-        // 1) classpath: resources 目录下的文件
-        URL url = MatHelper.class.getClassLoader().getResource(path);
-        if (url != null) {
-            try {
-                File f = new File(url.toURI());
-                if (f.exists()) return loadImage(f.toPath());
-            } catch (Exception ignored) {
-                // URI 转换失败，继续尝试其他方式
-            }
-        }
-        // 2) 文件系统绝对/相对路径
+        if (path == null || path.trim().isEmpty()) return new Mat();
+        // 1) 文件系统绝对/相对路径。
+        //    必须先于 classpath 查询：打包后的 fat jar 里类加载器是
+        //    LaunchedURLClassLoader（jar 嵌套 URL），JDK8 的 URLClassPath 对
+        //    "D:\...\xxx.png" 这种带盘符的绝对路径会抛 IllegalArgumentException("name")，
+        //    导致文件明明存在却读不到（IDE 直接跑目录 classpath 时不会触发）。
         File f = new File(path);
         if (f.exists()) return loadImage(f.toPath());
+        // 2) classpath: resources 目录下的文件（只查相对资源名，类加载器异常一律兜底）
+        if (!f.isAbsolute()) {
+            String resource = path.replace('\\', '/');
+            while (resource.startsWith("/")) resource = resource.substring(1);
+            try {
+                URL url = MatHelper.class.getClassLoader().getResource(resource);
+                if (url != null) {
+                    try {
+                        File cf = new File(url.toURI());
+                        if (cf.exists()) return loadImage(cf.toPath());
+                    } catch (Exception ignored) {
+                        // URI 转换失败，继续尝试其他方式
+                    }
+                }
+            } catch (RuntimeException ignored) {
+                // 类加载器不接受这个资源名，继续走文件系统
+            }
+        }
         // 3) 直接传给 OpenCV（可能是 OpenCV 能识别的特殊路径）
         return imread(path, IMREAD_UNCHANGED);
     }

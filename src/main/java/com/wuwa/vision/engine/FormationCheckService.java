@@ -2,6 +2,7 @@ package com.wuwa.vision.engine;
 
 import com.wuwa.vision.capture.CaptureRegion;
 import com.wuwa.vision.capture.ScreenCapture;
+import com.wuwa.vision.asset.AssetResourceService;
 import com.wuwa.vision.config.RegionConfigService;
 import com.wuwa.vision.config.WuwaVisionProperties;
 import com.wuwa.vision.engine.model.CharacterFormation;
@@ -18,6 +19,7 @@ import javax.imageio.ImageIO;
 import java.awt.*;
 import java.awt.image.BufferedImage;
 import java.io.File;
+import java.io.IOException;
 import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
@@ -51,6 +53,8 @@ public class FormationCheckService {
     private final RegionConfigService regionSettings;
     
     private final WuwaVisionProperties props;
+
+    private final AssetResourceService assetResourceService;
 
     private static final String TEMPLATE_DIR = "templates/";
 
@@ -390,19 +394,46 @@ public class FormationCheckService {
     /**
      * 加载模板 BGR 图片获取尺寸。
      *
-     * @param templatePath 模板 BGR 图路径（相对于 classpath）
+     * <p>打包版的 templates/ 是程序目录下的外部资源，不在 jar 的 classpath 中；
+     * 必须与 {@link #checkWithImage} 的模板匹配使用同一套资源查找顺序，
+     * 否则这里在 dist 下恒返回 [0, 0]，导致模板尺寸和出战角色检测出错。
+     *
+     * @param templatePath 模板 BGR 图路径（{@code templates/xxx} 或 classpath 相对路径）
      * @return [width, height]，加载失败返回 [0, 0]
      */
     private int[] loadTemplateSize(String templatePath) {
-        try (InputStream is = getClass().getClassLoader().getResourceAsStream(templatePath)) {
-            if (is == null) {
-                log.warn("模板文件不存在: {}", templatePath);
-                return new int[]{0, 0};
+        if (templatePath == null || templatePath.trim().isEmpty()) {
+            return new int[]{0, 0};
+        }
+        // 显式绝对路径直接读文件，避免把带盘符的路径交给 fat jar 的类加载器
+        File templateFile = new File(templatePath);
+        if (templateFile.isAbsolute()) {
+            try {
+                BufferedImage img = ImageIO.read(templateFile);
+                if (img != null) {
+                    return new int[]{img.getWidth(), img.getHeight()};
+                }
+            } catch (IOException e) {
+                log.warn("加载模板尺寸失败: {}", templatePath, e);
             }
+            log.warn("模板文件不存在或无法解码: {}", templatePath);
+            return new int[]{0, 0};
+        }
+        // AssetResourceService 与匹配器一致：先程序目录 templates/，再 classpath；
+        // 只传入相对资源名，不再用 classloader 直接查可能以 templates/ 开头的外部文件路径。
+        String relativePath = templatePath.replace('\\', '/');
+        while (relativePath.startsWith("/")) {
+            relativePath = relativePath.substring(1);
+        }
+        if (relativePath.startsWith(TEMPLATE_DIR)) {
+            relativePath = relativePath.substring(TEMPLATE_DIR.length());
+        }
+        try (InputStream is = assetResourceService.openAsset(relativePath)) {
             BufferedImage img = ImageIO.read(is);
             if (img != null) {
                 return new int[]{img.getWidth(), img.getHeight()};
             }
+            log.warn("模板文件无法解码: {}", templatePath);
         } catch (Exception e) {
             log.warn("加载模板尺寸失败: {}", templatePath, e);
         }

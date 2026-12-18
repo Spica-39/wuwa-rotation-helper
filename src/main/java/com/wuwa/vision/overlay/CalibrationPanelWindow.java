@@ -429,7 +429,7 @@ public class CalibrationPanelWindow {
                 raw = "✗ 标定已中断";
                 level = "error";
             } catch (Exception ex) {
-                log.warn("匹配标定失败: {}", ex.getMessage());
+                log.warn("匹配标定失败: {}", ex.getMessage(), ex);
                 raw = "✗ " + (ex.getMessage() != null ? ex.getMessage() : ex.toString());
                 level = "error";
             } finally {

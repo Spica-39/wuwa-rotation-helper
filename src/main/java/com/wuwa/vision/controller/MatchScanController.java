@@ -58,7 +58,7 @@ public class MatchScanController {
             MatchScanReport report = matchScanService.run();
             return ResponseEntity.ok(report);
         } catch (IllegalArgumentException | IllegalStateException e) {
-            log.warn("匹配标定失败: {}", e.getMessage());
+            log.warn("匹配标定失败: {}", e.getMessage(), e);
             return ResponseEntity.badRequest().body(Collections.singletonMap("error", e.getMessage()));
         } catch (Exception e) {
             log.error("匹配标定异常", e);

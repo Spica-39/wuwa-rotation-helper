@@ -478,23 +478,36 @@ public class DebugController {
     }
 
     /**
-     * 加载图片，优先从 classpath 查找，再查文件系统。
+     * 加载图片，优先查文件系统，再查 classpath。
      * 与 {@link com.wuwa.vision.recognition.MatHelper#loadTemplate} 逻辑对齐。
      */
     private BufferedImage readImage(String path) throws IOException {
-        // 1) classpath
-        java.net.URL url = getClass().getClassLoader().getResource(path);
-        if (url != null) {
-            try {
-                File f = new File(url.toURI());
-                if (f.exists()) return ImageIO.read(f);
-            } catch (Exception ignored) {
-            }
-        }
-        // 2) 文件系统绝对/相对路径
+        // 1) 文件系统绝对/相对路径（必须先于 classpath：fat jar 的类加载器遇到
+        //    带盘符的绝对路径会抛 IllegalArgumentException("name")）
         File f = new File(path);
         if (f.exists()) return ImageIO.read(f);
+        // 2) classpath
+        if (!f.isAbsolute()) {
+            try {
+                java.net.URL url = getClass().getClassLoader().getResource(normalizeResource(path));
+                if (url != null) {
+                    try {
+                        File cf = new File(url.toURI());
+                        if (cf.exists()) return ImageIO.read(cf);
+                    } catch (Exception ignored) {
+                    }
+                }
+            } catch (RuntimeException ignored) {
+            }
+        }
         return null;
+    }
+
+    /** 把文件系统风格路径归一化成 ClassLoader 资源名（正斜杠、无前导斜杠）。 */
+    private static String normalizeResource(String path) {
+        String resource = path.replace('\\', '/');
+        while (resource.startsWith("/")) resource = resource.substring(1);
+        return resource;
     }
 
     /**
@@ -604,17 +617,24 @@ public class DebugController {
     }
 
     /**
-     * 判断资源是否存在：先 classpath，再文件系统，与 {@link #readImage} 的查找顺序一致。
+     * 判断资源是否存在：先文件系统，再 classpath，与 {@link #readImage} 的查找顺序一致。
      */
     private boolean resourceExists(String path) {
-        java.net.URL url = getClass().getClassLoader().getResource(path);
-        if (url != null) {
+        File f = new File(path);
+        if (f.exists()) return true;
+        if (!f.isAbsolute()) {
             try {
-                if (new File(url.toURI()).exists()) return true;
-            } catch (Exception ignored) {
+                java.net.URL url = getClass().getClassLoader().getResource(normalizeResource(path));
+                if (url != null) {
+                    try {
+                        if (new File(url.toURI()).exists()) return true;
+                    } catch (Exception ignored) {
+                    }
+                }
+            } catch (RuntimeException ignored) {
             }
         }
-        return new File(path).exists();
+        return false;
     }
 
     private static String now() {
